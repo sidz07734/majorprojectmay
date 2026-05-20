@@ -1,0 +1,212 @@
+{
+  "ನಿವೇಶನ ಸಂಖ್ಯೆ": {
+    "canonical": "plot_number",
+    "confidence": 0.9,
+    "original": "ನಿವೇಶನ ಸಂಖ್ಯೆ"
+  },
+  "ಮಾಲೀಕರ ಹೆಸರು": {
+    "canonical": "owner_name",
+    "confidence": 0.9,
+    "original": "ಮಾಲೀಕರ ಹೆಸರು"
+  },
+  "ವಿಳಾಸ": {
+    "canonical": "address",
+    "confidence": 0.9,
+    "original": "ವಿಳಾಸ"
+  },
+  "ಆಸ್ತಿಯ ಉಪಯೋಗ": {
+    "canonical": "property_use",
+    "confidence": 0.9,
+    "original": "ಆಸ್ತಿಯ ಉಪಯೋಗ"
+  },
+  "ವಾರ್ಡ್ ನಂ . .": {
+    "canonical": "ward_number",
+    "confidence": 0.8,
+    "original": "ವಾರ್ಡ್ ನಂ . ."
+  },
+  "ಸ್ವತ್ತಿನ ವಿಸ್ತೀರ್ಣ": {
+    "canonical": "area",
+    "confidence": 0.8,
+    "original": "ಸ್ವತ್ತಿನ ವಿಸ್ತೀರ್ಣ"
+  },
+  "ಗ್ರಾಮ :": {
+    "canonical": "village",
+    "confidence": 0.9,
+    "original": "ಗ್ರಾಮ :"
+  },
+  "ಅರ್ಜಿ ಸಲ್ಲಿಸಿದವರು :": {
+    "canonical": "owner_name",
+    "confidence": 0.8,
+    "original": "ಅರ್ಜಿ ಸಲ್ಲಿಸಿದವರು :"
+  },
+  "ಅರ್ಜಿ ಸಲ್ಲಿಸಿದ ದಿನಾಂಕ :": {
+    "canonical": "registration_date",
+    "confidence": 0.9,
+    "original": "ಅರ್ಜಿ ಸಲ್ಲಿಸಿದ ದಿನಾಂಕ :"
+  },
+  "ಅನುಭೋಗ ಬಾಡಿಗೆ": {
+    "canonical": "property_use",
+    "confidence": 0.7,
+    "original": "ಅನುಭೋಗ ಬಾಡಿಗೆ"
+  },
+  "ಸಂದಾಯವಾದ ಆಸ್ತಿತೆರಿಗೆ": {
+    "canonical": "property_use",
+    "confidence": 0.7,
+    "original": "ಸಂದಾಯವಾದ ಆಸ್ತಿತೆರಿಗೆ"
+  },
+  "ಹೆಸರು": {
+    "canonical": "owner_name",
+    "confidence": 0.7,
+    "original": "ಹೆಸರು"
+  },
+  "ಸ್ವಂತ": {
+    "canonical": "property_use",
+    "confidence": 0.7,
+    "original": "ಸ್ವಂತ"
+  },
+  "ನಗರ : : ಬಿ.ಬಿ.ಎಂ.ಪಿ": {
+    "canonical": "district",
+    "confidence": 0.7,
+    "original": "ನಗರ : : ಬಿ.ಬಿ.ಎಂ.ಪಿ"
+  },
+  "ಹಳೆ ವಾರ್ಡ್ ಸಂಖ್ಯೆ ಮತ್ತು ಹೆಸರು": {
+    "canonical": "ward_number",
+    "confidence": 0.9,
+    "original": "ಹಳೆ ವಾರ್ಡ್ ಸಂಖ್ಯೆ ಮತ್ತು ಹೆಸರು"
+  },
+  "ಹೊಸ ವಾರ್ಡ್ ಸಂಖ್ಯೆ ಮತ್ತು ಹೆಸರು": {
+    "canonical": "ward_number",
+    "confidence": 0.9,
+    "original": "ಹೊಸ ವಾರ್ಡ್ ಸಂಖ್ಯೆ ಮತ್ತು ಹೆಸರು"
+  },
+  "ಸತ್ತಿನ ಪ್ರಕಾರ": {
+    "canonical": "property_use",
+    "confidence": 0.85,
+    "original": "ಸತ್ತಿನ ಪ್ರಕಾರ"
+  },
+  "ಸತ್ತಿನ ವಿಳಾಸ": {
+    "canonical": "address",
+    "confidence": 0.9,
+    "original": "ಸತ್ತಿನ ವಿಳಾಸ"
+  },
+  "ನಿವೇಶನದ ಅಳತೆ ( ಅಡಿ . ಮೀ .": {
+    "canonical": "dimensions",
+    "confidence": 0.8,
+    "original": "ನಿವೇಶನದ ಅಳತೆ ( ಅಡಿ . ಮೀ ."
+  },
+  "ನಿವೇಶನದ ವಿಸ್ತೀರ್ಣ ವಿಸ್ತೀರ್ಣ ( ಚ ( ಚ.ಮೀ , ಮೀ . . ) / ( ಚ.ಅ ) )": {
+    "canonical": "area",
+    "confidence": 0.8,
+    "original": "ನಿವೇಶನದ ವಿಸ್ತೀರ್ಣ ವಿಸ್ತೀರ್ಣ ( ಚ ( ಚ.ಮೀ , ಮೀ . . ) / ( ಚ.ಅ ) )"
+  },
+  "ಪೂರ್ವ - ಪಶ್ಚಿಮ x ಉತ್ತರ - ದಕ್ಷಿಣ": {
+    "canonical": "north_south_east_west",
+    "confidence": 0.75,
+    "original": "ಪೂರ್ವ - ಪಶ್ಚಿಮ X ಉತ್ತರ - ದಕ್ಷಿಣ"
+  },
+  "ಜಿಲೆ .. : : ಬೆಂಗಳೂರು ನಗರ": {
+    "canonical": "district",
+    "confidence": 0.7,
+    "original": "ಜಿಲೆ .. : : ಬೆಂಗಳೂರು ನಗರ"
+  },
+  "ಗ್ರಾಮ ನಮೂನೆ": {
+    "canonical": "village",
+    "confidence": 0.9,
+    "original": "ಗ್ರಾಮ ನಮೂನೆ"
+  },
+  "ತಾಲೂಕು ಮೊಹರು": {
+    "canonical": "taluk",
+    "confidence": 0.8,
+    "original": "ತಾಲೂಕು ಮೊಹರು"
+  },
+  "ತಾಲೂಕು : ಯಲಹಂಕ": {
+    "canonical": "taluk",
+    "confidence": 0.8,
+    "original": "ತಾಲೂಕು : ಯಲಹಂಕ"
+  },
+  "ವಿಸ್ತೀರ್ಣ": {
+    "canonical": "area",
+    "confidence": 0.9,
+    "original": "ವಿಸ್ತೀರ್ಣ"
+  },
+  "ತಂದೆಯ ಹೆಸರು ಮತ್ತು ವಿಳಾಸ": {
+    "canonical": "father_name",
+    "confidence": 0.9,
+    "original": "ತಂದೆಯ ಹೆಸರು ಮತ್ತು ವಿಳಾಸ"
+  },
+  "ಖಾತೆ": {
+    "canonical": "khata_number",
+    "confidence": 0.7,
+    "original": "ಖಾತೆ"
+  },
+  "ಒಟ್ಟು ವಿಸ್ತೀರ್ಣ": {
+    "canonical": "area",
+    "confidence": 0.9,
+    "original": "ಒಟ್ಟು ವಿಸ್ತೀರ್ಣ"
+  },
+  "ಸತ್ತಿನ ಸಂಖ್ಯೆ": {
+    "canonical": "site_number",
+    "confidence": 0.7,
+    "original": "ಸತ್ತಿನ ಸಂಖ್ಯೆ"
+  },
+  "ಚಕ್ಕುಬಂದಿ – ಉತ್ತರ": {
+    "canonical": "north",
+    "confidence": 0.9,
+    "original": "ಚಕ್ಕುಬಂದಿ – ಉತ್ತರ"
+  },
+  "ಚಕುಬಂದಿ – ಪೂರ್ವ": {
+    "canonical": "east",
+    "confidence": 0.9,
+    "original": "ಚಕುಬಂದಿ – ಪೂರ್ವ"
+  },
+  "ಚಕ್ಕುಬಂದಿ – ದಕ್ಷಿಣ": {
+    "canonical": "south",
+    "confidence": 0.9,
+    "original": "ಚಕ್ಕುಬಂದಿ – ದಕ್ಷಿಣ"
+  },
+  "| ktr no / w8 w8 / 28 / 13-14 ದಿನಾಂಕ 20 / 05 / / 2013 ರಂದು": {
+    "canonical": "registration_date",
+    "confidence": 0.9,
+    "original": "| KTR no / W8 W8 / 28 / 13-14 ದಿನಾಂಕ 20 / 05 / / 2013 ರಂದು"
+  },
+  "ಸತ್ತಿನ ತರಹ : : ಖಾಸಗಿ": {
+    "canonical": "property_use",
+    "confidence": 0.7,
+    "original": "ಸತ್ತಿನ ತರಹ : : ಖಾಸಗಿ"
+  },
+  "ಸೃತ್ತಿನ ತರದೆ : ಖಾಸಗಿ": {
+    "canonical": "property_use",
+    "confidence": 0.7,
+    "original": "ಸೃತ್ತಿನ ತರದೆ : ಖಾಸಗಿ"
+  },
+  "ಮಹಡಿ ಸಂಖ್ಯೆ": {
+    "canonical": "floor_number",
+    "confidence": 0.9,
+    "original": "ಮಹಡಿ ಸಂಖ್ಯೆ"
+  },
+  "ಚಕ್ಕುಬಂದಿ - - – ಪೂರ್ವ": {
+    "canonical": "east_boundary",
+    "confidence": 0.8,
+    "original": "ಚಕ್ಕುಬಂದಿ - - – ಪೂರ್ವ"
+  },
+  "ಚಕಬಂದಿ - – ಪಶ್ಚಿಮ": {
+    "canonical": "west_boundary",
+    "confidence": 0.8,
+    "original": "ಚಕಬಂದಿ - – ಪಶ್ಚಿಮ"
+  },
+  "ಚಕುಬಂದಿ - – ದಕ್ಷಿಣ": {
+    "canonical": "south_boundary",
+    "confidence": 0.8,
+    "original": "ಚಕುಬಂದಿ - – ದಕ್ಷಿಣ"
+  },
+  "ನಿವೇಶನದ ಅಳತೆ ( ಅಡಿ , / ಮೀ . )": {
+    "canonical": "area",
+    "confidence": 0.7,
+    "original": "ನಿವೇಶನದ ಅಳತೆ ( ಅಡಿ , / ಮೀ . )"
+  },
+  "ನಿವೇಶನದ ವಿಸ್ತೀರ್ಣ ( ( ಚ ಚ , , ಮೀ . . ) ) / ( ( ಚ.ಅ ) )": {
+    "canonical": "area",
+    "confidence": 0.7,
+    "original": "ನಿವೇಶನದ ವಿಸ್ತೀರ್ಣ ( ( ಚ ಚ , , ಮೀ . . ) ) / ( ( ಚ.ಅ ) )"
+  }
+}

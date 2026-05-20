@@ -1,0 +1,744 @@
+{
+  "district": [
+    {
+      "blob_id": "b10",
+      "text": "ಸತ್ತಿನ ಹೊಸ ಇ.ಪಿ.ಐ , ಡಿ ಸಂಖ್ಯೆ 1611781097",
+      "distance": 24.0,
+      "relation": "cell_below(merged)",
+      "source_blob_ids": [
+        "b10",
+        "b13"
+      ]
+    },
+    {
+      "blob_id": "b10",
+      "text": "ಸತ್ತಿನ ಹೊಸ ಇ.ಪಿ.ಐ , ಡಿ ಸಂಖ್ಯೆ",
+      "distance": 24.0,
+      "relation": "below",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b13",
+      "text": "1611781097",
+      "distance": 78.0,
+      "relation": "below",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b7",
+      "text": "ಸತ್ತಿನ ತರಹ : : ಖಾಸಗಿ",
+      "distance": 147.0,
+      "relation": "right_of",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b0",
+      "text": "ಬೃಹತ್ ಬೆಂಗಳೂರು ಮಹಾನಗರ ಪಾಲಿಕೆ",
+      "distance": 168.0,
+      "relation": "above",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b5",
+      "text": "ಜಿಲೆ .. : : ಬೆಂಗಳೂರು ನಗರ",
+      "distance": 193.0,
+      "relation": "left_of",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b24",
+      "text": ". . )",
+      "distance": 217.0,
+      "relation": "below",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b8",
+      "text": "ಸತ್ತಿನ ವರ್ಗೀಕರಣ : ನಮೂನೆ - ಏ ವಹಿ",
+      "distance": 243.0,
+      "relation": "right_of+1",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b32",
+      "text": "40 X 60 / 12.19 X 18.29",
+      "distance": 285.0,
+      "relation": "below",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b37",
+      "text": "ಸತ್ತಿನ ವಿವರಗಳು ( ಅಪಾರ್ಟೆಂಟ್ / ಬಹು ಮಾಲೀಕತ್ಯದ ಕಟ್ಟಡಗಳಿಗೆ ಮಾತ್ರ )",
+      "distance": 509.0,
+      "relation": "col_scan",
+      "source_blob_ids": []
+    }
+  ],
+  "ward_number": [
+    {
+      "blob_id": "b14",
+      "text": "NA",
+      "distance": 32.0,
+      "relation": "below",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b7",
+      "text": "ಸತ್ತಿನ ತರಹ : : ಖಾಸಗಿ",
+      "distance": 74.0,
+      "relation": "above",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b17",
+      "text": "ರೇಖಾಂಶ ಮತ್ತು ಅಕ್ಷಾಂಶ 77.5832772 ಮತ್ತು 13.0605137 222.97 / 2400",
+      "distance": 76.0,
+      "relation": "cell_below(merged)",
+      "source_blob_ids": [
+        "b17",
+        "b20",
+        "b29"
+      ]
+    },
+    {
+      "blob_id": "b17",
+      "text": "ರೇಖಾಂಶ ಮತ್ತು ಅಕ್ಷಾಂಶ",
+      "distance": 76.0,
+      "relation": "below",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b12",
+      "text": "ಹೊಸ ವಾರ್ಡ್ ಸಂಖ್ಯೆ ಮತ್ತು ಹೆಸರು",
+      "distance": 100.0,
+      "relation": "right_of",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b10",
+      "text": "ಸತ್ತಿನ ಹೊಸ ಇ.ಪಿ.ಐ , ಡಿ ಸಂಖ್ಯೆ",
+      "distance": 119.0,
+      "relation": "left_of",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b20",
+      "text": "77.5832772 ಮತ್ತು 13.0605137",
+      "distance": 125.0,
+      "relation": "below",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b2",
+      "text": "ನಮೂನೆ - - ಎ ( ನಿಯಮ - 11 )",
+      "distance": 138.0,
+      "relation": "above",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b0",
+      "text": "ಬೃಹತ್ ಬೆಂಗಳೂರು ಮಹಾನಗರ ಪಾಲಿಕೆ",
+      "distance": 208.0,
+      "relation": "above",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b29",
+      "text": "222.97 / 2400",
+      "distance": 219.0,
+      "relation": "below",
+      "source_blob_ids": []
+    }
+  ],
+  "site_number": [
+    {
+      "blob_id": "b19",
+      "text": "141/140/153",
+      "distance": 29.0,
+      "relation": "cell_below(merged)",
+      "source_blob_ids": [
+        "b19"
+      ]
+    },
+    {
+      "blob_id": "b19",
+      "text": "141/140/153",
+      "distance": 29.0,
+      "relation": "below",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b27",
+      "text": "801017 - CAL , , CQAL Layout /",
+      "distance": 121.0,
+      "relation": "below",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b31",
+      "text": "Deffence Layout , , Kodigehalli ,",
+      "distance": 142.0,
+      "relation": "below",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b33",
+      "text": "153,5th Cross Rd , Defence",
+      "distance": 166.0,
+      "relation": "below",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b17",
+      "text": "ರೇಖಾಂಶ ಮತ್ತು ಅಕ್ಷಾಂಶ",
+      "distance": 277.0,
+      "relation": "right_of",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b42",
+      "text": "ಮಹಡಿ ಸಂಖ್ಯೆ / ಬಾಕ್",
+      "distance": 317.0,
+      "relation": "below",
+      "source_blob_ids": []
+    }
+  ],
+  "property_use": [
+    {
+      "blob_id": "b21",
+      "text": "ಕಟ್ಟಡದೊಂದಿಗೆ ಸೈಟ್",
+      "distance": 28.0,
+      "relation": "cell_below(merged)",
+      "source_blob_ids": [
+        "b21"
+      ]
+    },
+    {
+      "blob_id": "b21",
+      "text": "ಕಟ್ಟಡದೊಂದಿಗೆ ಸೈಟ್",
+      "distance": 28.0,
+      "relation": "below",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b26",
+      "text": "ಕಟ್ಟಡದ ಪಿಂತ್ ಏರಿಯ ( ಚ ಚ.ಮೀ , ಮೀ ) / ( ಚ ಚ.ಅ , ಅ )",
+      "distance": 75.0,
+      "relation": "below",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b30",
+      "text": "NA",
+      "distance": 122.0,
+      "relation": "below",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b45",
+      "text": "ಪಾರ್ಕಿಂಗ್ ಪಾರ್ಕಿಂಗ್",
+      "distance": 320.0,
+      "relation": "below",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b54",
+      "text": "ಲಭ್ಯತೆ ಅಭ್ಯತೆ / / ಯೂನಿಟ್ ಯೂನಿಟ್ಸ್‌ / ಏರಿಯ",
+      "distance": 340.0,
+      "relation": "below",
+      "source_blob_ids": []
+    }
+  ],
+  "address": [
+    {
+      "blob_id": "b27",
+      "text": "801017 - CAL , , CQAL Layout /",
+      "distance": 29.0,
+      "relation": "cell_below(merged)",
+      "source_blob_ids": [
+        "b27"
+      ]
+    },
+    {
+      "blob_id": "b27",
+      "text": "801017 - CAL , , CQAL Layout /",
+      "distance": 29.0,
+      "relation": "below",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b31",
+      "text": "Deffence Layout , , Kodigehalli ,",
+      "distance": 50.0,
+      "relation": "below",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b33",
+      "text": "153,5th Cross Rd , Defence",
+      "distance": 74.0,
+      "relation": "below",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b34",
+      "text": "layout , , Defence",
+      "distance": 94.0,
+      "relation": "below",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b35",
+      "text": "layout , Defence",
+      "distance": 119.0,
+      "relation": "below",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b36",
+      "text": "layout , , 560092",
+      "distance": 141.0,
+      "relation": "below",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b42",
+      "text": "ಮಹಡಿ ಸಂಖ್ಯೆ / ಬಾಕ್",
+      "distance": 225.0,
+      "relation": "below",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b24",
+      "text": ". . )",
+      "distance": 272.0,
+      "relation": "right_of",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b58",
+      "text": "NA NA",
+      "distance": 312.0,
+      "relation": "below",
+      "source_blob_ids": []
+    }
+  ],
+  "owner_name": [
+    {
+      "blob_id": "b58",
+      "text": "NA NA",
+      "distance": 49.0,
+      "relation": "cell_below(merged)",
+      "source_blob_ids": [
+        "b58"
+      ]
+    },
+    {
+      "blob_id": "b58",
+      "text": "NA NA",
+      "distance": 49.0,
+      "relation": "below",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b48",
+      "text": "ಫಾಟ್ ಸಂಖ್ಯೆ",
+      "distance": 60.0,
+      "relation": "right_of",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b52",
+      "text": "(",
+      "distance": 156.0,
+      "relation": "right_of",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b49",
+      "text": "ವಿಸ್ತಿರ್ಣ ( ( ಚ.ಮೀ. ( ) ಏರಿಯಾ ( ( ಕ.ಮೀ . . ) ) (",
+      "distance": 253.0,
+      "relation": "right_of",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b91",
+      "text": "SITE NO 154",
+      "distance": 301.0,
+      "relation": "below",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b95",
+      "text": "ಸಾಧೀನತೆಗೆ ಪೂರಕ ದಾಖಲೆಗಳು :",
+      "distance": 348.0,
+      "relation": "below",
+      "source_blob_ids": []
+    }
+  ],
+  "north": [
+    {
+      "blob_id": "b91",
+      "text": "SITE NO 154 ಸಾಧೀನತೆಗೆ ಪೂರಕ ದಾಖಲೆಗಳು :",
+      "distance": 32.0,
+      "relation": "cell_below(merged)",
+      "source_blob_ids": [
+        "b91",
+        "b95"
+      ]
+    },
+    {
+      "blob_id": "b91",
+      "text": "SITE NO 154",
+      "distance": 32.0,
+      "relation": "below",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b95",
+      "text": "ಸಾಧೀನತೆಗೆ ಪೂರಕ ದಾಖಲೆಗಳು :",
+      "distance": 79.0,
+      "relation": "below",
+      "source_blob_ids": []
+    }
+  ],
+  "east": [
+    {
+      "blob_id": "b92",
+      "text": "ROAD",
+      "distance": 32.0,
+      "relation": "below",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b89",
+      "text": "ಚಕ್ಕುಬಂದಿ – ಪರಿಮ",
+      "distance": 158.0,
+      "relation": "right_of",
+      "source_blob_ids": []
+    }
+  ],
+  "south": [
+    {
+      "blob_id": "b94",
+      "text": "SITE NO 152 ಸತ್ತಿನ ಭಾವಚಿತ್ರ",
+      "distance": 31.0,
+      "relation": "cell_below(merged)",
+      "source_blob_ids": [
+        "b94",
+        "b97"
+      ]
+    },
+    {
+      "blob_id": "b94",
+      "text": "SITE NO 152",
+      "distance": 31.0,
+      "relation": "below",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b97",
+      "text": "ಸತ್ತಿನ ಭಾವಚಿತ್ರ",
+      "distance": 81.0,
+      "relation": "below",
+      "source_blob_ids": []
+    }
+  ],
+  "dimensions": [
+    {
+      "blob_id": "b24",
+      "text": ". . )",
+      "distance": 7.0,
+      "relation": "right_of",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b32",
+      "text": "40 X 60 / 12.19 X 18.29",
+      "distance": 49.0,
+      "relation": "cell_below(merged)",
+      "source_blob_ids": [
+        "b32"
+      ]
+    },
+    {
+      "blob_id": "b32",
+      "text": "40 X 60 / 12.19 X 18.29",
+      "distance": 49.0,
+      "relation": "below",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b37",
+      "text": "ಸತ್ತಿನ ವಿವರಗಳು ( ಅಪಾರ್ಟೆಂಟ್ / ಬಹು ಮಾಲೀಕತ್ಯದ ಕಟ್ಟಡಗಳಿಗೆ ಮಾತ್ರ )",
+      "distance": 173.0,
+      "relation": "below",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b39",
+      "text": "ಕಾರ್ಪೆಟ್",
+      "distance": 209.0,
+      "relation": "below",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b43",
+      "text": "DALSTOF",
+      "distance": 233.0,
+      "relation": "below",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b48",
+      "text": "ಫಾಟ್ ಸಂಖ್ಯೆ",
+      "distance": 234.0,
+      "relation": "below",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b52",
+      "text": "(",
+      "distance": 255.0,
+      "relation": "below",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b53",
+      "text": "M (",
+      "distance": 255.0,
+      "relation": "below",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b59",
+      "text": "NA",
+      "distance": 311.0,
+      "relation": "below",
+      "source_blob_ids": []
+    }
+  ],
+  "area": [
+    {
+      "blob_id": "b29",
+      "text": "222.97 / 2400",
+      "distance": 29.0,
+      "relation": "cell_below(merged)",
+      "source_blob_ids": [
+        "b29"
+      ]
+    },
+    {
+      "blob_id": "b29",
+      "text": "222.97 / 2400",
+      "distance": 29.0,
+      "relation": "below",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b26",
+      "text": "ಕಟ್ಟಡದ ಪಿಂತ್ ಏರಿಯ ( ಚ ಚ.ಮೀ , ಮೀ ) / ( ಚ ಚ.ಅ , ಅ )",
+      "distance": 60.0,
+      "relation": "right_of",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b37",
+      "text": "ಸತ್ತಿನ ವಿವರಗಳು ( ಅಪಾರ್ಟೆಂಟ್ / ಬಹು ಮಾಲೀಕತ್ಯದ ಕಟ್ಟಡಗಳಿಗೆ ಮಾತ್ರ )",
+      "distance": 174.0,
+      "relation": "below",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b40",
+      "text": "ಆಡಿಷನಲ್ ಬಿಲ್ಮಪ್ | ಸೂಪರ್ ಬಿಲ್ಮಪ್",
+      "distance": 212.0,
+      "relation": "below",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b44",
+      "text": "ಅವಿಭಜಿತ",
+      "distance": 224.0,
+      "relation": "below",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b49",
+      "text": "ವಿಸ್ತಿರ್ಣ ( ( ಚ.ಮೀ. ( ) ಏರಿಯಾ ( ( ಕ.ಮೀ . . ) ) (",
+      "distance": 234.0,
+      "relation": "below",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b56",
+      "text": "59 )",
+      "distance": 260.0,
+      "relation": "below",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b63",
+      "text": "NA",
+      "distance": 311.0,
+      "relation": "below",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b62",
+      "text": "NA",
+      "distance": 312.0,
+      "relation": "below",
+      "source_blob_ids": []
+    }
+  ],
+  "north_south_east_west": [
+    {
+      "blob_id": "b32",
+      "text": "40 X 60 / 12.19 X 18.29",
+      "distance": 5.0,
+      "relation": "cell_below(merged)",
+      "source_blob_ids": [
+        "b32"
+      ]
+    },
+    {
+      "blob_id": "b32",
+      "text": "40 X 60 / 12.19 X 18.29",
+      "distance": 5.0,
+      "relation": "below",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b37",
+      "text": "ಸತ್ತಿನ ವಿವರಗಳು ( ಅಪಾರ್ಟೆಂಟ್ / ಬಹು ಮಾಲೀಕತ್ಯದ ಕಟ್ಟಡಗಳಿಗೆ ಮಾತ್ರ )",
+      "distance": 129.0,
+      "relation": "below",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b29",
+      "text": "222.97 / 2400",
+      "distance": 130.0,
+      "relation": "right_of",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b39",
+      "text": "ಕಾರ್ಪೆಟ್",
+      "distance": 165.0,
+      "relation": "below",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b43",
+      "text": "DALSTOF",
+      "distance": 189.0,
+      "relation": "below",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b48",
+      "text": "ಫಾಟ್ ಸಂಖ್ಯೆ",
+      "distance": 190.0,
+      "relation": "below",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b52",
+      "text": "(",
+      "distance": 211.0,
+      "relation": "below",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b53",
+      "text": "M (",
+      "distance": 211.0,
+      "relation": "below",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b59",
+      "text": "NA",
+      "distance": 267.0,
+      "relation": "below",
+      "source_blob_ids": []
+    }
+  ],
+  "registration_date": [
+    {
+      "blob_id": "b100",
+      "text": "ಆದೇಶದಂತೆ ಕ್ರಯ ಪತ್ರ / ಧಾನ ಪತ್ರ ನಂ BYP / 953 / / 13- 14 ದಿನಾಂಕ 10 / 05 / 2013 ರಂದು ಖಾತೆ ವರ್ಗಾಯಿಸಿದ",
+      "distance": 3.0,
+      "relation": "cell_below(merged)",
+      "source_blob_ids": [
+        "b100",
+        "b101"
+      ]
+    },
+    {
+      "blob_id": "b100",
+      "text": "ಆದೇಶದಂತೆ ಕ್ರಯ ಪತ್ರ / ಧಾನ ಪತ್ರ ನಂ BYP / 953 / / 13-",
+      "distance": 3.0,
+      "relation": "below",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b101",
+      "text": "14 ದಿನಾಂಕ 10 / 05 / 2013 ರಂದು ಖಾತೆ ವರ್ಗಾಯಿಸಿದ",
+      "distance": 29.0,
+      "relation": "below",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b96",
+      "text": "ಹಕ್ಕು , ಬದಲಾವಣೆ ಕಡತದ ಸಂಖ್ಯೆ ,",
+      "distance": 76.0,
+      "relation": "above",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b93",
+      "text": "SITE NO 166 AND 167",
+      "distance": 129.0,
+      "relation": "above",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b89",
+      "text": "ಚಕ್ಕುಬಂದಿ – ಪರಿಮ",
+      "distance": 173.0,
+      "relation": "above",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b82",
+      "text": "NA",
+      "distance": 217.0,
+      "relation": "above",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b83",
+      "text": "NA",
+      "distance": 218.0,
+      "relation": "above",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b74",
+      "text": "ಮೇಲಾವಣೆ ತರಹ",
+      "distance": 272.0,
+      "relation": "above",
+      "source_blob_ids": []
+    },
+    {
+      "blob_id": "b73",
+      "text": "ಅನುಭೋಗ",
+      "distance": 273.0,
+      "relation": "above",
+      "source_blob_ids": []
+    }
+  ]
+}

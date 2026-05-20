@@ -1,0 +1,221 @@
+{
+  "document_id": "9_5874e7db69",
+  "image_path": "/Users/nityareddy/Desktop/CS/projects/MINI_PROJECT/khata/9.jpg",
+  "fields": {
+    "district": {
+      "field": "district",
+      "header_text": "ನಗರ : : ಬಿ.ಬಿ.ಎಂ.ಪಿ",
+      "value": "ಸತ್ತಿನ ಹೊಸ ಇ.ಪಿ.ಐ , ಡಿ ಸಂಖ್ಯೆ 1611781097",
+      "alternatives": [],
+      "raw_kannada": "ಸತ್ತಿನ ಹೊಸ ಇ.ಪಿ.ಐ , ಡಿ ಸಂಖ್ಯೆ 1611781097",
+      "translated": "The new EPI of the deceased, D number 1611781097",
+      "ocr_confidence": 0.8532958775758743,
+      "llm_confidence": 0.8532958775758743,
+      "final_confidence": 0.4778456914424896,
+      "translation_valid": false,
+      "status": "rejected",
+      "retry_count": 2,
+      "reason": "high-confidence cell_below; LLM skipped"
+    },
+    "ward_number": {
+      "field": "ward_number",
+      "header_text": "ಹಳೆ ವಾರ್ಡ್ ಸಂಖ್ಯೆ ಮತ್ತು ಹೆಸರು",
+      "value": "ರೇಖಾಂಶ ಮತ್ತು ಅಕ್ಷಾಂಶ 77.5832772 ಮತ್ತು 13.0605137 222.97 / 2400",
+      "alternatives": [],
+      "raw_kannada": "ರೇಖಾಂಶ ಮತ್ತು ಅಕ್ಷಾಂಶ 77.5832772 ಮತ್ತು 13.0605137 222.97 / 2400",
+      "translated": "Longitude and latitude 77.5832772 and 13.0605137 222.97 / 2400",
+      "ocr_confidence": 0.8567937513192495,
+      "llm_confidence": 0.8567937513192495,
+      "final_confidence": 0.4798045007387797,
+      "translation_valid": false,
+      "status": "rejected",
+      "retry_count": 2,
+      "reason": "high-confidence cell_below; LLM skipped"
+    },
+    "site_number": {
+      "field": "site_number",
+      "header_text": "ಸತ್ತಿನ ಸಂಖ್ಯೆ",
+      "value": "141/140/153",
+      "alternatives": [],
+      "raw_kannada": null,
+      "translated": "141/140/153",
+      "ocr_confidence": 0.986112654209137,
+      "llm_confidence": 0.986112654209137,
+      "final_confidence": 0.986112654209137,
+      "translation_valid": true,
+      "status": "accepted",
+      "retry_count": 0,
+      "reason": "high-confidence cell_below; LLM skipped"
+    },
+    "property_use": {
+      "field": "property_use",
+      "header_text": "ಸತ್ತಿನ ಪ್ರಕಾರ",
+      "value": "ಕಟ್ಟಡದೊಂದಿಗೆ ಸೈಟ್",
+      "alternatives": [],
+      "raw_kannada": "ಕಟ್ಟಡದೊಂದಿಗೆ ಸೈಟ್",
+      "translated": "Site with building",
+      "ocr_confidence": 0.8279515504837036,
+      "llm_confidence": 0.8279515504837036,
+      "final_confidence": 0.8279515504837036,
+      "translation_valid": true,
+      "status": "accepted",
+      "retry_count": 0,
+      "reason": "high-confidence cell_below; LLM skipped"
+    },
+    "address": {
+      "field": "address",
+      "header_text": "ಸತ್ತಿನ ವಿಳಾಸ",
+      "value": "801017 - CAL , , CQAL Layout /",
+      "alternatives": [],
+      "raw_kannada": null,
+      "translated": "801017 - CAL , , CQAL Layout /",
+      "ocr_confidence": 0.9617405533790588,
+      "llm_confidence": 0.9617405533790588,
+      "final_confidence": 0.9617405533790588,
+      "translation_valid": true,
+      "status": "accepted",
+      "retry_count": 0,
+      "reason": "high-confidence cell_below; LLM skipped"
+    },
+    "owner_name": {
+      "field": "owner_name",
+      "header_text": "ಹೆಸರು",
+      "value": "NA NA",
+      "alternatives": [],
+      "raw_kannada": null,
+      "translated": "NA NA",
+      "ocr_confidence": 0.990409642457962,
+      "llm_confidence": 0.990409642457962,
+      "final_confidence": 0.990409642457962,
+      "translation_valid": true,
+      "status": "accepted",
+      "retry_count": 0,
+      "reason": "high-confidence cell_below; LLM skipped"
+    },
+    "north": {
+      "field": "north",
+      "header_text": "ಚಕ್ಕುಬಂದಿ – ಉತ್ತರ",
+      "value": "SITE NO 154",
+      "alternatives": [
+        "SITE NO 154 ಸಾಧೀನತೆಗೆ ಪೂರಕ ದಾಖಲೆಗಳು :",
+        "ಸಾಧೀನತೆಗೆ ಪೂರಕ ದಾಖಲೆಗಳು :"
+      ],
+      "raw_kannada": null,
+      "translated": "SITE NO 154",
+      "ocr_confidence": 0.9830889503161112,
+      "llm_confidence": 0.983,
+      "final_confidence": 0.9830355801264445,
+      "translation_valid": true,
+      "status": "accepted",
+      "retry_count": 0,
+      "reason": "The candidate 'SITE NO 154' is the most relevant and semantically correct value for the field 'north', as it represents a site number typically found in property documents. It has the highest OCR confidence and is not a label."
+    },
+    "east": {
+      "field": "east",
+      "header_text": "ಚಕುಬಂದಿ – ಪೂರ್ವ",
+      "value": "ROAD",
+      "alternatives": [
+        "ಚಕ್ಕುಬಂದಿ – ಪರಿಮ"
+      ],
+      "raw_kannada": null,
+      "translated": "ROAD",
+      "ocr_confidence": 0.9923348426818848,
+      "llm_confidence": 0.992,
+      "final_confidence": 0.9921339370727539,
+      "translation_valid": true,
+      "status": "accepted",
+      "retry_count": 0,
+      "reason": "The candidate 'ROAD' has the highest OCR confidence (0.992) and is a plausible value for the 'east' field in a property document, while 'ಚಕ್ಕುಬಂದಿ – ಪರಿಮ' is less relevant and has lower confidence."
+    },
+    "south": {
+      "field": "south",
+      "header_text": "ಚಕ್ಕುಬಂದಿ – ದಕ್ಷಿಣ",
+      "value": "SITE NO 152 ಸತ್ತಿನ ಭಾವಚಿತ್ರ",
+      "alternatives": [],
+      "raw_kannada": "SITE NO 152 ಸತ್ತಿನ ಭಾವಚಿತ್ರ",
+      "translated": "SITE NO 152 Portrait of the deceased",
+      "ocr_confidence": 0.9017733732859294,
+      "llm_confidence": 0.9017733732859294,
+      "final_confidence": 0.6312413613001505,
+      "translation_valid": false,
+      "status": "review",
+      "retry_count": 0,
+      "reason": "high-confidence cell_below; LLM skipped"
+    },
+    "dimensions": {
+      "field": "dimensions",
+      "header_text": "ನಿವೇಶನದ ಅಳತೆ ( ಅಡಿ . ಮೀ .",
+      "value": "40 X 60 / 12.19 X 18.29",
+      "alternatives": [],
+      "raw_kannada": null,
+      "translated": "40 X 60 / 12.19 X 18.29",
+      "ocr_confidence": 0.872545233794621,
+      "llm_confidence": 0.872545233794621,
+      "final_confidence": 0.872545233794621,
+      "translation_valid": true,
+      "status": "accepted",
+      "retry_count": 0,
+      "reason": "high-confidence cell_below; LLM skipped"
+    },
+    "area": {
+      "field": "area",
+      "header_text": "ನಿವೇಶನದ ವಿಸ್ತೀರ್ಣ ವಿಸ್ತೀರ್ಣ ( ಚ ( ಚ.ಮೀ , ಮೀ . . ) / ( ಚ.ಅ ) )",
+      "value": "222.97 / 2400",
+      "alternatives": [],
+      "raw_kannada": null,
+      "translated": "222.97 / 2400",
+      "ocr_confidence": 0.9728143413861593,
+      "llm_confidence": 0.9728143413861593,
+      "final_confidence": 0.9728143413861594,
+      "translation_valid": true,
+      "status": "accepted",
+      "retry_count": 0,
+      "reason": "high-confidence cell_below; LLM skipped"
+    },
+    "north_south_east_west": {
+      "field": "north_south_east_west",
+      "header_text": "ಪೂರ್ವ - ಪಶ್ಚಿಮ X ಉತ್ತರ - ದಕ್ಷಿಣ",
+      "value": "40 X 60 / 12.19 X 18.29",
+      "alternatives": [],
+      "raw_kannada": null,
+      "translated": "40 X 60 / 12.19 X 18.29",
+      "ocr_confidence": 0.872545233794621,
+      "llm_confidence": 0.872545233794621,
+      "final_confidence": 0.872545233794621,
+      "translation_valid": true,
+      "status": "accepted",
+      "retry_count": 0,
+      "reason": "high-confidence cell_below; LLM skipped"
+    },
+    "registration_date": {
+      "field": "registration_date",
+      "header_text": "| KTR no / W8 W8 / 28 / 13-14 ದಿನಾಂಕ 20 / 05 / / 2013 ರಂದು",
+      "value": "10 / 05 / 2013",
+      "alternatives": [
+        "14 ದಿನಾಂಕ 10 / 05 / 2013",
+        "20 / 05 / / 2013"
+      ],
+      "raw_kannada": null,
+      "translated": "10 / 05 / 2013",
+      "ocr_confidence": 0.0,
+      "llm_confidence": 0.807,
+      "final_confidence": 0.38736000000000004,
+      "translation_valid": true,
+      "status": "rejected",
+      "retry_count": 2,
+      "reason": "The candidate '14 ದಿನಾಂಕ 10 / 05 / 2013' contains a date format and is the most relevant to the registration date field. It has a higher confidence than other candidates and is semantically correct. The other candidates either contain extraneous information or are less relevant."
+    }
+  },
+  "stamps": [
+    {
+      "bbox": {
+        "x1": 55,
+        "y1": 57,
+        "x2": 183,
+        "y2": 185
+      },
+      "text": "",
+      "blob_ids": []
+    }
+  ]
+}

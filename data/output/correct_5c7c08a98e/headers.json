@@ -1,0 +1,74 @@
+[
+  {
+    "blob_id": "b6",
+    "original_text": "ನಗರ : : ಬಿ.ಬಿ.ಎಂ.ಪಿ",
+    "canonical_field": "district",
+    "confidence": 0.95
+  },
+  {
+    "blob_id": "b11",
+    "original_text": "ಹಳೆ ವಾರ್ಡ್ ಸಂಖ್ಯೆ ಮತ್ತು ಹೆಸರು",
+    "canonical_field": "ward_number",
+    "confidence": 0.95
+  },
+  {
+    "blob_id": "b16",
+    "original_text": "ಸತ್ತಿನ ಸಂಖ್ಯೆ",
+    "canonical_field": "site_number",
+    "confidence": 0.95
+  },
+  {
+    "blob_id": "b22",
+    "original_text": "ಸತ್ತಿನ ವಿಳಾಸ",
+    "canonical_field": "address",
+    "confidence": 0.95
+  },
+  {
+    "blob_id": "b45",
+    "original_text": "ಹೆಸರು",
+    "canonical_field": "owner_name",
+    "confidence": 0.95
+  },
+  {
+    "blob_id": "b47",
+    "original_text": "ವಿಸ್ತೀರ್ಣ",
+    "canonical_field": "area",
+    "confidence": 0.95
+  },
+  {
+    "blob_id": "b83",
+    "original_text": "ಚಕ್ಕುಬಂದಿ – ಉತ್ತರ",
+    "canonical_field": "north",
+    "confidence": 0.95
+  },
+  {
+    "blob_id": "b7",
+    "original_text": "ಸೃತ್ತಿನ ತರದೆ : ಖಾಸಗಿ",
+    "canonical_field": "property_use",
+    "confidence": 0.7
+  },
+  {
+    "blob_id": "b37",
+    "original_text": "ಮಹಡಿ ಸಂಖ್ಯೆ",
+    "canonical_field": "floor_number",
+    "confidence": 0.9
+  },
+  {
+    "blob_id": "b84",
+    "original_text": "ಚಕ್ಕುಬಂದಿ - - – ಪೂರ್ವ",
+    "canonical_field": "east_boundary",
+    "confidence": 0.8
+  },
+  {
+    "blob_id": "b85",
+    "original_text": "ಚಕಬಂದಿ - – ಪಶ್ಚಿಮ",
+    "canonical_field": "west_boundary",
+    "confidence": 0.8
+  },
+  {
+    "blob_id": "b86",
+    "original_text": "ಚಕುಬಂದಿ - – ದಕ್ಷಿಣ",
+    "canonical_field": "south_boundary",
+    "confidence": 0.8
+  }
+]

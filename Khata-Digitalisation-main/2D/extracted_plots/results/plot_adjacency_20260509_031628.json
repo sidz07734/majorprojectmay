@@ -1,0 +1,1146 @@
+{
+  "76": {
+    "plot_number": 76,
+    "adjacent": {
+      "north": "Road",
+      "south": "Road",
+      "east": "Road",
+      "west": 77
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "77": {
+    "plot_number": 77,
+    "adjacent": {
+      "north": "Road",
+      "south": "Road",
+      "east": 76,
+      "west": 78
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "78": {
+    "plot_number": 78,
+    "adjacent": {
+      "north": "Road",
+      "south": "Road",
+      "east": 77,
+      "west": 79
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "79": {
+    "plot_number": 79,
+    "adjacent": {
+      "north": "Road",
+      "south": "Road",
+      "east": 78,
+      "west": 80
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "80": {
+    "plot_number": 80,
+    "adjacent": {
+      "north": "Road",
+      "south": "Road",
+      "east": 79,
+      "west": 81
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "81": {
+    "plot_number": 81,
+    "adjacent": {
+      "north": "Road",
+      "south": "Road",
+      "east": 80,
+      "west": 82
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "82": {
+    "plot_number": 82,
+    "adjacent": {
+      "north": "Road",
+      "south": "Road",
+      "east": 81,
+      "west": 83
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "83": {
+    "plot_number": 83,
+    "adjacent": {
+      "north": "Road",
+      "south": "Road",
+      "east": 82,
+      "west": 84
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "84": {
+    "plot_number": 84,
+    "adjacent": {
+      "north": "Road",
+      "south": "Road",
+      "east": 83,
+      "west": 85
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "85": {
+    "plot_number": 85,
+    "adjacent": {
+      "north": "Road",
+      "south": "Road",
+      "east": 84,
+      "west": 86
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "86": {
+    "plot_number": 86,
+    "adjacent": {
+      "north": "Road",
+      "south": "Road",
+      "east": 85,
+      "west": 87
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "87": {
+    "plot_number": 87,
+    "adjacent": {
+      "north": "Road",
+      "south": "Road",
+      "east": 86,
+      "west": 88
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "88": {
+    "plot_number": 88,
+    "adjacent": {
+      "north": "Road",
+      "south": "Road",
+      "east": 87,
+      "west": "Road"
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "10": {
+    "plot_number": 10,
+    "adjacent": {
+      "north": 1,
+      "south": "Road",
+      "east": "Road",
+      "west": "Road"
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "39": {
+    "plot_number": 39,
+    "adjacent": {
+      "north": 38,
+      "south": "Road",
+      "east": "Road",
+      "west": "Road"
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "38": {
+    "plot_number": 38,
+    "adjacent": {
+      "north": 37,
+      "south": 39,
+      "east": "Road",
+      "west": "Road"
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "1": {
+    "plot_number": 1,
+    "adjacent": {
+      "north": 2,
+      "south": 10,
+      "east": "Road",
+      "west": "Road"
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "37": {
+    "plot_number": 37,
+    "adjacent": {
+      "north": 36,
+      "south": 38,
+      "east": "Road",
+      "west": "Road"
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "36": {
+    "plot_number": 36,
+    "adjacent": {
+      "north": 35,
+      "south": 37,
+      "east": "Road",
+      "west": "Road"
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "2": {
+    "plot_number": 2,
+    "adjacent": {
+      "north": 3,
+      "south": 1,
+      "east": "Road",
+      "west": "Road"
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "35": {
+    "plot_number": 35,
+    "adjacent": {
+      "north": 34,
+      "south": 36,
+      "east": "Road",
+      "west": "Road"
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "3": {
+    "plot_number": 3,
+    "adjacent": {
+      "north": 4,
+      "south": 2,
+      "east": "Road",
+      "west": "Road"
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "28": {
+    "plot_number": 28,
+    "adjacent": {
+      "north": 27,
+      "south": "Road",
+      "east": "Road",
+      "west": 29
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "29": {
+    "plot_number": 29,
+    "adjacent": {
+      "north": 30,
+      "south": "Road",
+      "east": 28,
+      "west": "Road"
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "4": {
+    "plot_number": 4,
+    "adjacent": {
+      "north": 5,
+      "south": 3,
+      "east": "Road",
+      "west": "Road"
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "27": {
+    "plot_number": 27,
+    "adjacent": {
+      "north": 26,
+      "south": 28,
+      "east": "Road",
+      "west": 30
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "30": {
+    "plot_number": 30,
+    "adjacent": {
+      "north": 26,
+      "south": 29,
+      "east": 27,
+      "west": "Road"
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "31": {
+    "plot_number": 31,
+    "adjacent": {
+      "north": 32,
+      "south": "Road",
+      "east": "Road",
+      "west": 34
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "34": {
+    "plot_number": 34,
+    "adjacent": {
+      "north": 33,
+      "south": 35,
+      "east": 31,
+      "west": "Road"
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "5": {
+    "plot_number": 5,
+    "adjacent": {
+      "north": 6,
+      "south": 4,
+      "east": "Road",
+      "west": "Road"
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "6": {
+    "plot_number": 6,
+    "adjacent": {
+      "north": 7,
+      "south": 5,
+      "east": "Road",
+      "west": "Road"
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "26": {
+    "plot_number": 26,
+    "adjacent": {
+      "north": "Road",
+      "south": 30,
+      "east": "Road",
+      "west": "Road"
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "32": {
+    "plot_number": 32,
+    "adjacent": {
+      "north": "Road",
+      "south": 31,
+      "east": "Road",
+      "west": 33
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "33": {
+    "plot_number": 33,
+    "adjacent": {
+      "north": "Road",
+      "south": 34,
+      "east": 32,
+      "west": "Road"
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "7": {
+    "plot_number": 7,
+    "adjacent": {
+      "north": 8,
+      "south": 6,
+      "east": "Road",
+      "west": "Road"
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "8": {
+    "plot_number": 8,
+    "adjacent": {
+      "north": 9,
+      "south": 7,
+      "east": "Road",
+      "west": "Road"
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "25": {
+    "plot_number": 25,
+    "adjacent": {
+      "north": "Road",
+      "south": "Road",
+      "east": "Road",
+      "west": 24
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "24": {
+    "plot_number": 24,
+    "adjacent": {
+      "north": "Road",
+      "south": "Road",
+      "east": 25,
+      "west": 23
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "23": {
+    "plot_number": 23,
+    "adjacent": {
+      "north": "Road",
+      "south": "Road",
+      "east": 24,
+      "west": 22
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "22": {
+    "plot_number": 22,
+    "adjacent": {
+      "north": "Road",
+      "south": "Road",
+      "east": 23,
+      "west": 21
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "21": {
+    "plot_number": 21,
+    "adjacent": {
+      "north": "Road",
+      "south": "Road",
+      "east": 22,
+      "west": 20
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "20": {
+    "plot_number": 20,
+    "adjacent": {
+      "north": "Road",
+      "south": "Road",
+      "east": 21,
+      "west": "Road"
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "19": {
+    "plot_number": 19,
+    "adjacent": {
+      "north": "Road",
+      "south": "Road",
+      "east": "Road",
+      "west": 18
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "18": {
+    "plot_number": 18,
+    "adjacent": {
+      "north": "Road",
+      "south": "Road",
+      "east": 19,
+      "west": 17
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "17": {
+    "plot_number": 17,
+    "adjacent": {
+      "north": "Road",
+      "south": "Road",
+      "east": 18,
+      "west": 16
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "16": {
+    "plot_number": 16,
+    "adjacent": {
+      "north": "Road",
+      "south": "Road",
+      "east": 17,
+      "west": 15
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "15": {
+    "plot_number": 15,
+    "adjacent": {
+      "north": "Road",
+      "south": "Road",
+      "east": 16,
+      "west": 14
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "14": {
+    "plot_number": 14,
+    "adjacent": {
+      "north": "Road",
+      "south": "Road",
+      "east": 15,
+      "west": 13
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "13": {
+    "plot_number": 13,
+    "adjacent": {
+      "north": "Road",
+      "south": "Road",
+      "east": 14,
+      "west": 12
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "12": {
+    "plot_number": 12,
+    "adjacent": {
+      "north": "Road",
+      "south": "Road",
+      "east": 13,
+      "west": 11
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "11": {
+    "plot_number": 11,
+    "adjacent": {
+      "north": "Road",
+      "south": "Road",
+      "east": 12,
+      "west": "Road"
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "75": {
+    "plot_number": 75,
+    "adjacent": {
+      "north": 58,
+      "south": "Road",
+      "east": "Road",
+      "west": 74
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "74": {
+    "plot_number": 74,
+    "adjacent": {
+      "north": 59,
+      "south": "Road",
+      "east": 75,
+      "west": 73
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "73": {
+    "plot_number": 73,
+    "adjacent": {
+      "north": 60,
+      "south": "Road",
+      "east": 74,
+      "west": 72
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "72": {
+    "plot_number": 72,
+    "adjacent": {
+      "north": 61,
+      "south": "Road",
+      "east": 73,
+      "west": 71
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "71": {
+    "plot_number": 71,
+    "adjacent": {
+      "north": 62,
+      "south": "Road",
+      "east": 72,
+      "west": 70
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "70": {
+    "plot_number": 70,
+    "adjacent": {
+      "north": 63,
+      "south": "Road",
+      "east": 71,
+      "west": 69
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "69": {
+    "plot_number": 69,
+    "adjacent": {
+      "north": 64,
+      "south": "Road",
+      "east": 70,
+      "west": 68
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "68": {
+    "plot_number": 68,
+    "adjacent": {
+      "north": 65,
+      "south": "Road",
+      "east": 69,
+      "west": 67
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "67": {
+    "plot_number": 67,
+    "adjacent": {
+      "north": 66,
+      "south": "Road",
+      "east": 68,
+      "west": "Road"
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "58": {
+    "plot_number": 58,
+    "adjacent": {
+      "north": "Road",
+      "south": 75,
+      "east": "Road",
+      "west": 59
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "59": {
+    "plot_number": 59,
+    "adjacent": {
+      "north": "Road",
+      "south": 74,
+      "east": 58,
+      "west": 60
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "60": {
+    "plot_number": 60,
+    "adjacent": {
+      "north": "Road",
+      "south": 73,
+      "east": 59,
+      "west": 61
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "61": {
+    "plot_number": 61,
+    "adjacent": {
+      "north": "Road",
+      "south": 72,
+      "east": 60,
+      "west": 62
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "62": {
+    "plot_number": 62,
+    "adjacent": {
+      "north": "Road",
+      "south": 71,
+      "east": 61,
+      "west": 63
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "63": {
+    "plot_number": 63,
+    "adjacent": {
+      "north": "Road",
+      "south": 70,
+      "east": 62,
+      "west": 64
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "64": {
+    "plot_number": 64,
+    "adjacent": {
+      "north": "Road",
+      "south": 69,
+      "east": 63,
+      "west": 65
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "65": {
+    "plot_number": 65,
+    "adjacent": {
+      "north": "Road",
+      "south": 68,
+      "east": 64,
+      "west": 66
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "66": {
+    "plot_number": 66,
+    "adjacent": {
+      "north": "Road",
+      "south": 67,
+      "east": 65,
+      "west": "Road"
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "57": {
+    "plot_number": 57,
+    "adjacent": {
+      "north": 40,
+      "south": "Road",
+      "east": "Road",
+      "west": 56
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "56": {
+    "plot_number": 56,
+    "adjacent": {
+      "north": 41,
+      "south": "Road",
+      "east": 57,
+      "west": 55
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "55": {
+    "plot_number": 55,
+    "adjacent": {
+      "north": 42,
+      "south": "Road",
+      "east": 56,
+      "west": 54
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "54": {
+    "plot_number": 54,
+    "adjacent": {
+      "north": 43,
+      "south": "Road",
+      "east": 55,
+      "west": 53
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "53": {
+    "plot_number": 53,
+    "adjacent": {
+      "north": 44,
+      "south": "Road",
+      "east": 54,
+      "west": 52
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "52": {
+    "plot_number": 52,
+    "adjacent": {
+      "north": 45,
+      "south": "Road",
+      "east": 53,
+      "west": 51
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "51": {
+    "plot_number": 51,
+    "adjacent": {
+      "north": 46,
+      "south": "Road",
+      "east": 52,
+      "west": 50
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "50": {
+    "plot_number": 50,
+    "adjacent": {
+      "north": 47,
+      "south": "Road",
+      "east": 51,
+      "west": 49
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "49": {
+    "plot_number": 49,
+    "adjacent": {
+      "north": 48,
+      "south": "Road",
+      "east": 50,
+      "west": "Road"
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "40": {
+    "plot_number": 40,
+    "adjacent": {
+      "north": "Road",
+      "south": 57,
+      "east": "Road",
+      "west": 41
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "41": {
+    "plot_number": 41,
+    "adjacent": {
+      "north": "Road",
+      "south": 56,
+      "east": 40,
+      "west": 42
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "42": {
+    "plot_number": 42,
+    "adjacent": {
+      "north": "Road",
+      "south": 55,
+      "east": 41,
+      "west": 43
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "43": {
+    "plot_number": 43,
+    "adjacent": {
+      "north": "Road",
+      "south": 54,
+      "east": 42,
+      "west": 44
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "44": {
+    "plot_number": 44,
+    "adjacent": {
+      "north": "Road",
+      "south": 53,
+      "east": 43,
+      "west": 45
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "45": {
+    "plot_number": 45,
+    "adjacent": {
+      "north": "Road",
+      "south": 52,
+      "east": 44,
+      "west": 46
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "46": {
+    "plot_number": 46,
+    "adjacent": {
+      "north": "Road",
+      "south": 51,
+      "east": 45,
+      "west": 47
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "47": {
+    "plot_number": 47,
+    "adjacent": {
+      "north": "Road",
+      "south": 50,
+      "east": 46,
+      "west": 48
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "48": {
+    "plot_number": 48,
+    "adjacent": {
+      "north": "Road",
+      "south": 49,
+      "east": 47,
+      "west": "Road"
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  },
+  "9": {
+    "plot_number": 9,
+    "adjacent": {
+      "north": "Road",
+      "south": 8,
+      "east": "Road",
+      "west": "Road"
+    },
+    "dimension": {
+      "north-south": null,
+      "east-west": null
+    }
+  }
+}

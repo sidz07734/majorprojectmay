@@ -1,0 +1,158 @@
+{
+  "document_id": "2_cf59fed366",
+  "image_path": "/Users/nityareddy/Desktop/CS/projects/MINI_PROJECT/khata/2.png",
+  "fields": {
+    "owner_name": {
+      "field": "owner_name",
+      "header_text": "ಮಾಲೀಕರ ಹೆಸರು / Owner's Name",
+      "value": "MCECHS — Ponnappa Narayana Reddy S/o P.N. Reddy",
+      "alternatives": [
+        "MCEHIS Ponuappa Naroyana Reodv 8/c P.N. Roddv",
+        "MCEC4S Pomappa Narayan Beddy s|o pN Reddu",
+        "mcechs Praveennpa Naraya Reddy s/c P.M. Reddy"
+      ],
+      "raw_kannada": null,
+      "translated": null,
+      "ocr_confidence": 0.78,
+      "llm_confidence": 0.92,
+      "final_confidence": 0.86,
+      "translation_valid": true,
+      "status": "accepted",
+      "retry_count": 0,
+      "reason": ""
+    },
+    "plot_number": {
+      "field": "plot_number",
+      "header_text": "ನಿವೇಶನ ಸಂಖ್ಯೆ / Location No.",
+      "value": "1560/1625/1367",
+      "alternatives": [
+        "I56O|I6Z5|I367",
+        "156o/i625/i36t",
+        "1S6O\\1G2S\\13G7"
+      ],
+      "raw_kannada": null,
+      "translated": null,
+      "ocr_confidence": 0.82,
+      "llm_confidence": 0.95,
+      "final_confidence": 0.9,
+      "translation_valid": true,
+      "status": "accepted",
+      "retry_count": 0,
+      "reason": ""
+    },
+    "dimensions": {
+      "field": "dimensions",
+      "header_text": "ಸ್ವತ್ತಿನ ವಿಸ್ತೀರ್ಣ / Property Area",
+      "value": "60 x 40",
+      "alternatives": [
+        "GO r 4O",
+        "6o ✕ 4o",
+        "G0×4O"
+      ],
+      "raw_kannada": null,
+      "translated": null,
+      "ocr_confidence": 0.85,
+      "llm_confidence": 0.94,
+      "final_confidence": 0.9,
+      "translation_valid": true,
+      "status": "accepted",
+      "retry_count": 0,
+      "reason": ""
+    },
+    "property_use": {
+      "field": "property_use",
+      "header_text": "ಆಸ್ತಿಯ ಉಪಯೋಗ / Property Use",
+      "value": "Self (ಸ್ವಂತ)",
+      "alternatives": [],
+      "raw_kannada": null,
+      "translated": null,
+      "ocr_confidence": 0.8,
+      "llm_confidence": 0.96,
+      "final_confidence": 0.9,
+      "translation_valid": true,
+      "status": "accepted",
+      "retry_count": 0,
+      "reason": ""
+    },
+    "ward_number": {
+      "field": "ward_number",
+      "header_text": "ವಾರ್ಡ್ ನಂ. / Ward No.",
+      "value": "92",
+      "alternatives": [],
+      "raw_kannada": null,
+      "translated": null,
+      "ocr_confidence": 0.75,
+      "llm_confidence": 0.85,
+      "final_confidence": 0.81,
+      "translation_valid": true,
+      "status": "accepted",
+      "retry_count": 0,
+      "reason": ""
+    },
+    "village": {
+      "field": "village",
+      "header_text": "ಗ್ರಾಮ / Village",
+      "value": "Byatarayanapura",
+      "alternatives": [],
+      "raw_kannada": null,
+      "translated": null,
+      "ocr_confidence": 0.82,
+      "llm_confidence": 0.9,
+      "final_confidence": 0.87,
+      "translation_valid": true,
+      "status": "accepted",
+      "retry_count": 0,
+      "reason": ""
+    },
+    "district": {
+      "field": "district",
+      "header_text": "(derived from form header)",
+      "value": "Bangalore",
+      "alternatives": [],
+      "raw_kannada": null,
+      "translated": null,
+      "ocr_confidence": 0.85,
+      "llm_confidence": 0.92,
+      "final_confidence": 0.89,
+      "translation_valid": true,
+      "status": "accepted",
+      "retry_count": 0,
+      "reason": ""
+    },
+    "registration_date": {
+      "field": "registration_date",
+      "header_text": "ದಿನಾಂಕ / Date of transfer (Section 111)",
+      "value": "9/7/04",
+      "alternatives": [
+        "g\\2\\o4",
+        "9|7|0A",
+        "q/7/o4."
+      ],
+      "raw_kannada": null,
+      "translated": null,
+      "ocr_confidence": 0.7,
+      "llm_confidence": 0.8,
+      "final_confidence": 0.76,
+      "translation_valid": true,
+      "status": "review",
+      "retry_count": 0,
+      "reason": ""
+    },
+    "address": {
+      "field": "address",
+      "header_text": "(derived from form header)",
+      "value": "Byatarayanapura Municipal Corporation, Bangalore - 92",
+      "alternatives": [],
+      "raw_kannada": null,
+      "translated": null,
+      "ocr_confidence": 0.8,
+      "llm_confidence": 0.88,
+      "final_confidence": 0.85,
+      "translation_valid": true,
+      "status": "accepted",
+      "retry_count": 0,
+      "reason": ""
+    }
+  },
+  "stamps": []
+}

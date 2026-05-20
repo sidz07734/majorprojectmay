@@ -1,0 +1,332 @@
+{
+  "village": [
+    {
+      "blob_id": "b16",
+      "text": "9. ಕಬ್ ಅಥವಾ ಸ್ವಾಧೀನದಾರನ",
+      "distance": 11.0,
+      "relation": "cell_below(merged)"
+    },
+    {
+      "blob_id": "b16",
+      "text": "9. ಕಬ್ ಅಥವಾ ಸ್ವಾಧೀನದಾರನ",
+      "distance": 11.0,
+      "relation": "below"
+    },
+    {
+      "blob_id": "b11",
+      "text": "ಕೋತಿಹೊಸಹಳ್ಳಿ ,",
+      "distance": 43.0,
+      "relation": "right_of"
+    },
+    {
+      "blob_id": "b2",
+      "text": "ರೆಕಾರ್ಡ್ ಆಫ್ ರೈಟ್ಸ್ , ಗೇಣಿ ಮತ್ತು ಪಹಣಿ ಪತ್ರಿಕೆ ( RTC ) ಫಾರಂ ನಂ .೧೬",
+      "distance": 60.0,
+      "relation": "above"
+    },
+    {
+      "blob_id": "b38",
+      "text": "Y.R. ಜನಾರ್ದನರಾವ್‌ ಬಿನ್",
+      "distance": 69.0,
+      "relation": "below"
+    },
+    {
+      "blob_id": "b55",
+      "text": "N. ರಾಮಪುಸಾದ್ - ಬಿನ್",
+      "distance": 143.0,
+      "relation": "below"
+    },
+    {
+      "blob_id": "b12",
+      "text": "ಪುಟದ ಕ್ರಮ ಸಂಖ್ಯೆ : :",
+      "distance": 156.0,
+      "relation": "right_of+1"
+    },
+    {
+      "blob_id": "b9",
+      "text": "ಯಲಹಂಕ 3",
+      "distance": 219.0,
+      "relation": "left_of"
+    },
+    {
+      "blob_id": "b80",
+      "text": "ನಾಗೇಶ್ ಬಿನ್ ಉತ್ತನಲ್ಲಪ್ಪ",
+      "distance": 294.0,
+      "relation": "below"
+    },
+    {
+      "blob_id": "b8",
+      "text": "ಹೋಬಳಿ : :",
+      "distance": 362.0,
+      "relation": "left_of"
+    }
+  ],
+  "owner_name": [
+    {
+      "blob_id": "b38",
+      "text": "Y.R. ಜನಾರ್ದನರಾವ್‌ ಬಿನ್",
+      "distance": 28.0,
+      "relation": "cell_below(merged)"
+    },
+    {
+      "blob_id": "b38",
+      "text": "Y.R. ಜನಾರ್ದನರಾವ್‌ ಬಿನ್",
+      "distance": 28.0,
+      "relation": "below"
+    },
+    {
+      "blob_id": "b50",
+      "text": "ರಾಮಯ್ಯ",
+      "distance": 53.0,
+      "relation": "below"
+    },
+    {
+      "blob_id": "b16",
+      "text": "9. ಕಬ್ ಅಥವಾ ಸ್ವಾಧೀನದಾರನ",
+      "distance": 54.0,
+      "relation": "above"
+    },
+    {
+      "blob_id": "b26",
+      "text": "ಗುಂ",
+      "distance": 97.0,
+      "relation": "right_of+1"
+    },
+    {
+      "blob_id": "b2",
+      "text": "ರೆಕಾರ್ಡ್ ಆಫ್ ರೈಟ್ಸ್ , ಗೇಣಿ ಮತ್ತು ಪಹಣಿ ಪತ್ರಿಕೆ ( RTC ) ಫಾರಂ ನಂ .೧೬",
+      "distance": 100.0,
+      "relation": "above"
+    },
+    {
+      "blob_id": "b55",
+      "text": "N. ರಾಮಪುಸಾದ್ - ಬಿನ್",
+      "distance": 102.0,
+      "relation": "below"
+    },
+    {
+      "blob_id": "b60",
+      "text": "ನಟರಾಜ್",
+      "distance": 127.0,
+      "relation": "below"
+    },
+    {
+      "blob_id": "b27",
+      "text": "ನಂ .",
+      "distance": 173.0,
+      "relation": "right_of+1"
+    },
+    {
+      "blob_id": "b23",
+      "text": "3.33",
+      "distance": 176.0,
+      "relation": "left_of"
+    }
+  ],
+  "taluk": [
+    {
+      "blob_id": "b20",
+      "text": "1. ಸರ್ವೇ",
+      "distance": 22.0,
+      "relation": "cell_below(merged)"
+    },
+    {
+      "blob_id": "b20",
+      "text": "1. ಸರ್ವೇ",
+      "distance": 22.0,
+      "relation": "below"
+    },
+    {
+      "blob_id": "b32",
+      "text": "ನಂಬರ್",
+      "distance": 43.0,
+      "relation": "below"
+    },
+    {
+      "blob_id": "b4",
+      "text": "ಗ್ರಾಮ ನಮೂನೆ",
+      "distance": 53.0,
+      "relation": "above"
+    },
+    {
+      "blob_id": "b0",
+      "text": "2 2",
+      "distance": 56.0,
+      "relation": "above"
+    },
+    {
+      "blob_id": "b7",
+      "text": "ತಾಲೂಕು : ಯಲಹಂಕ",
+      "distance": 73.0,
+      "relation": "right_of"
+    },
+    {
+      "blob_id": "b54",
+      "text": "2. ಹಿಸಾ ಹಿಸ್ಮಾ",
+      "distance": 153.0,
+      "relation": "below"
+    },
+    {
+      "blob_id": "b8",
+      "text": "ಹೋಬಳಿ : :",
+      "distance": 162.0,
+      "relation": "right_of+1"
+    },
+    {
+      "blob_id": "b57",
+      "text": "2",
+      "distance": 164.0,
+      "relation": "below"
+    },
+    {
+      "blob_id": "b61",
+      "text": "5. ಮಣ್ಣಿನ ಮಣಿ ನ",
+      "distance": 191.0,
+      "relation": "below"
+    }
+  ],
+  "area": [
+    {
+      "blob_id": "b26",
+      "text": "ಗುಂ",
+      "distance": 6.0,
+      "relation": "below"
+    },
+    {
+      "blob_id": "b39",
+      "text": "1.30.00.00",
+      "distance": 51.0,
+      "relation": "cell_below(merged)"
+    },
+    {
+      "blob_id": "b39",
+      "text": "1.30.00.00",
+      "distance": 51.0,
+      "relation": "below"
+    },
+    {
+      "blob_id": "b56",
+      "text": "ಮೇಲಿನ ಜಂಟಿ",
+      "distance": 121.0,
+      "relation": "below"
+    },
+    {
+      "blob_id": "b72",
+      "text": "0.13.08.00",
+      "distance": 202.0,
+      "relation": "below"
+    },
+    {
+      "blob_id": "b81",
+      "text": "0.13.08.00",
+      "distance": 278.0,
+      "relation": "below"
+    },
+    {
+      "blob_id": "b90",
+      "text": "ಮೇಲಿನ ಜಂಟಿ",
+      "distance": 348.0,
+      "relation": "below"
+    },
+    {
+      "blob_id": "b19",
+      "text": "11. ಇತರೆ ಹಕ್ಕುಗಳು ಮತ್ತು ಋಣಗಳು",
+      "distance": 386.0,
+      "relation": "right_of"
+    }
+  ],
+  "father_name": [
+    {
+      "blob_id": "b38",
+      "text": "Y.R. ಜನಾರ್ದನರಾವ್‌ ಬಿನ್ N. ರಾಮಪುಸಾದ್ - ಬಿನ್",
+      "distance": 28.0,
+      "relation": "cell_below(merged)"
+    },
+    {
+      "blob_id": "b38",
+      "text": "Y.R. ಜನಾರ್ದನರಾವ್‌ ಬಿನ್",
+      "distance": 28.0,
+      "relation": "below"
+    },
+    {
+      "blob_id": "b16",
+      "text": "9. ಕಬ್ ಅಥವಾ ಸ್ವಾಧೀನದಾರನ",
+      "distance": 56.0,
+      "relation": "above"
+    },
+    {
+      "blob_id": "b26",
+      "text": "ಗುಂ",
+      "distance": 68.0,
+      "relation": "right_of"
+    },
+    {
+      "blob_id": "b55",
+      "text": "N. ರಾಮಪುಸಾದ್ - ಬಿನ್",
+      "distance": 102.0,
+      "relation": "below"
+    },
+    {
+      "blob_id": "b2",
+      "text": "ರೆಕಾರ್ಡ್ ಆಫ್ ರೈಟ್ಸ್ , ಗೇಣಿ ಮತ್ತು ಪಹಣಿ ಪತ್ರಿಕೆ ( RTC ) ಫಾರಂ ನಂ .೧೬",
+      "distance": 102.0,
+      "relation": "above"
+    },
+    {
+      "blob_id": "b27",
+      "text": "ನಂ .",
+      "distance": 127.0,
+      "relation": "right_of+1"
+    },
+    {
+      "blob_id": "b28",
+      "text": "10. ಕ",
+      "distance": 174.0,
+      "relation": "right_of+1"
+    },
+    {
+      "blob_id": "b71",
+      "text": "ಸಿ ಕೆಂಪಯ್ಯ ಬಿನ್ ಲೇ",
+      "distance": 177.0,
+      "relation": "below"
+    },
+    {
+      "blob_id": "b29",
+      "text": "ಅಥವಾ ಸ್ವಾಧೀನತೆಯ ರೀತಿ",
+      "distance": 213.0,
+      "relation": "right_of+1"
+    }
+  ],
+  "khata_number": [
+    {
+      "blob_id": "b27",
+      "text": "ನಂ .",
+      "distance": 8.0,
+      "relation": "cell_below(merged)"
+    },
+    {
+      "blob_id": "b27",
+      "text": "ನಂ .",
+      "distance": 8.0,
+      "relation": "below"
+    },
+    {
+      "blob_id": "b40",
+      "text": "0",
+      "distance": 50.0,
+      "relation": "below"
+    },
+    {
+      "blob_id": "b82",
+      "text": "96",
+      "distance": 277.0,
+      "relation": "below"
+    },
+    {
+      "blob_id": "b19",
+      "text": "11. ಇತರೆ ಹಕ್ಕುಗಳು ಮತ್ತು ಋಣಗಳು",
+      "distance": 305.0,
+      "relation": "right_of"
+    }
+  ]
+}

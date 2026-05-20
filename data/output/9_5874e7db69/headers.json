@@ -1,0 +1,80 @@
+[
+  {
+    "blob_id": "b6",
+    "original_text": "ನಗರ : : ಬಿ.ಬಿ.ಎಂ.ಪಿ",
+    "canonical_field": "district",
+    "confidence": 0.95
+  },
+  {
+    "blob_id": "b11",
+    "original_text": "ಹಳೆ ವಾರ್ಡ್ ಸಂಖ್ಯೆ ಮತ್ತು ಹೆಸರು",
+    "canonical_field": "ward_number",
+    "confidence": 0.95
+  },
+  {
+    "blob_id": "b16",
+    "original_text": "ಸತ್ತಿನ ಸಂಖ್ಯೆ",
+    "canonical_field": "site_number",
+    "confidence": 0.95
+  },
+  {
+    "blob_id": "b18",
+    "original_text": "ಸತ್ತಿನ ಪ್ರಕಾರ",
+    "canonical_field": "property_use",
+    "confidence": 0.95
+  },
+  {
+    "blob_id": "b22",
+    "original_text": "ಸತ್ತಿನ ವಿಳಾಸ",
+    "canonical_field": "address",
+    "confidence": 0.95
+  },
+  {
+    "blob_id": "b47",
+    "original_text": "ಹೆಸರು",
+    "canonical_field": "owner_name",
+    "confidence": 0.95
+  },
+  {
+    "blob_id": "b87",
+    "original_text": "ಚಕ್ಕುಬಂದಿ – ಉತ್ತರ",
+    "canonical_field": "north",
+    "confidence": 0.95
+  },
+  {
+    "blob_id": "b88",
+    "original_text": "ಚಕುಬಂದಿ – ಪೂರ್ವ",
+    "canonical_field": "east",
+    "confidence": 0.95
+  },
+  {
+    "blob_id": "b90",
+    "original_text": "ಚಕ್ಕುಬಂದಿ – ದಕ್ಷಿಣ",
+    "canonical_field": "south",
+    "confidence": 0.95
+  },
+  {
+    "blob_id": "b23",
+    "original_text": "ನಿವೇಶನದ ಅಳತೆ ( ಅಡಿ . ಮೀ .",
+    "canonical_field": "dimensions",
+    "confidence": 0.95
+  },
+  {
+    "blob_id": "b25",
+    "original_text": "ನಿವೇಶನದ ವಿಸ್ತೀರ್ಣ ವಿಸ್ತೀರ್ಣ ( ಚ ( ಚ.ಮೀ , ಮೀ . . ) / ( ಚ.ಅ ) )",
+    "canonical_field": "area",
+    "confidence": 0.95
+  },
+  {
+    "blob_id": "b28",
+    "original_text": "ಪೂರ್ವ - ಪಶ್ಚಿಮ X ಉತ್ತರ - ದಕ್ಷಿಣ",
+    "canonical_field": "north_south_east_west",
+    "confidence": 0.95
+  },
+  {
+    "blob_id": "b99",
+    "original_text": "| KTR no / W8 W8 / 28 / 13-14 ದಿನಾಂಕ 20 / 05 / / 2013 ರಂದು",
+    "canonical_field": "registration_date",
+    "confidence": 0.95
+  }
+]

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2873" height="1878" viewBox="0 0 2873 1878">
+<style>
+  .plot-area { fill: rgba(0,0,0,0); stroke: #00a000; stroke-width: 2; cursor: pointer; transition: all 0.18s ease; }
+  .plot-area:hover { fill: rgba(37, 99, 235, 0.12); stroke: #2563eb; stroke-width: 3.5; filter: drop-shadow(0 0 4px rgba(37, 99, 235, 0.35)); }
+  .plot-area.selected { fill: rgba(245, 158, 11, 0.14); stroke: #f59e0b; stroke-width: 4; }
+  .plot-label { pointer-events: none; user-select: none; font-family: Arial, sans-serif; font-weight: 600; }
+</style>
+</svg>

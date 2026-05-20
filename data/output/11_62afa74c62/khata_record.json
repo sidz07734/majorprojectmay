@@ -1,0 +1,163 @@
+{
+  "document_id": "11_62afa74c62",
+  "image_path": "/Users/nityareddy/Desktop/CS/projects/MINI_PROJECT/khata/11.png",
+  "fields": {
+    "village": {
+      "field": "village",
+      "header_text": "ಗ್ರಾಮ : :",
+      "value": "ಕೋತಿಹೊಸಹಳ್ಳಿ ,",
+      "alternatives": [
+        "ಯಲಹಂಕ 3",
+        "9. ಕಬ್ ಅಥವಾ ಸ್ವಾಧೀನದಾರನ"
+      ],
+      "raw_kannada": "ಕೋತಿಹೊಸಹಳ್ಳಿ ,",
+      "translated": "Kothihosahalli,",
+      "ocr_confidence": 0.5930697619915009,
+      "llm_confidence": 0.593,
+      "final_confidence": 0.4744223238372802,
+      "translation_valid": true,
+      "status": "rejected",
+      "retry_count": 2,
+      "reason": "The candidate 'ಕೋತಿಹೊಸಹಳ್ಳಿ ,' is the most plausible value for the 'village' field, as it resembles a village name and has the highest confidence among relevant candidates. Other candidates either do not represent village names or are less relevant."
+    },
+    "owner_name": {
+      "field": "owner_name",
+      "header_text": "ಹೆಸರು",
+      "value": "Y.R. ಜನಾರ್ದನರಾವ್‌ ಬಿನ್",
+      "alternatives": [
+        "N. ರಾಮಪುಸಾದ್ - ಬಿನ್",
+        "ರಾಮಯ್ಯ",
+        "ನಟರಾಜ್"
+      ],
+      "raw_kannada": "Y.R. ಜನಾರ್ದನರಾವ್‌ ಬಿನ್",
+      "translated": "Y.R. ಜನಾರ್ದನರಾವ್‌ ಬಿನ್",
+      "ocr_confidence": 0.5247606436411539,
+      "llm_confidence": 0.525,
+      "final_confidence": 0.2939463841756184,
+      "translation_valid": false,
+      "status": "rejected",
+      "retry_count": 2,
+      "reason": "The candidate 'Y.R. ಜನಾರ್ದನರಾವ್‌ ಬಿನ್' is the most complete and plausible name for the owner, fitting the context of a property document. It has the highest spatial proximity and is a merged cell candidate, indicating it likely represents a full name."
+    },
+    "taluk": {
+      "field": "taluk",
+      "header_text": "ತಾಲೂಕು ಮೊಹರು",
+      "value": "ಯಲಹಂಕ",
+      "alternatives": [
+        "null"
+      ],
+      "raw_kannada": "ಯಲಹಂಕ",
+      "translated": "Yelahanka",
+      "ocr_confidence": 0.0,
+      "llm_confidence": 0.876,
+      "final_confidence": 0.42047999999999996,
+      "translation_valid": true,
+      "status": "rejected",
+      "retry_count": 2,
+      "reason": "The candidate 'ತಾಲೂಕು : ಯಲಹಂಕ' is the most relevant and semantically correct for the field 'taluk'. It has a high OCR confidence of 0.876 and directly corresponds to the expected value for a taluk in property documents."
+    },
+    "area": {
+      "field": "area",
+      "header_text": "ವಿಸ್ತೀರ್ಣ",
+      "value": "1.30.00.00",
+      "alternatives": [
+        "0.13.08.00",
+        "1.30.00.00"
+      ],
+      "raw_kannada": null,
+      "translated": "1.30.00.00",
+      "ocr_confidence": 0.9659848213195801,
+      "llm_confidence": 0.966,
+      "final_confidence": 0.9659939285278321,
+      "translation_valid": true,
+      "status": "accepted",
+      "retry_count": 0,
+      "reason": "The candidate '1.30.00.00' has the highest OCR confidence (0.966) and is a plausible format for an area value in property documents, making it the best choice."
+    },
+    "father_name": {
+      "field": "father_name",
+      "header_text": "ತಂದೆಯ ಹೆಸರು ಮತ್ತು ವಿಳಾಸ",
+      "value": "Y.R. ಜನಾರ್ದನರಾವ್‌ ಬಿನ್ N. ರಾಮಪುಸಾದ್ - ಬಿನ್",
+      "alternatives": [
+        "Y.R. ಜನಾರ್ದನರಾವ್‌ ಬಿನ್",
+        "N. ರಾಮಪುಸಾದ್ - ಬಿನ್"
+      ],
+      "raw_kannada": "Y.R. ಜನಾರ್ದನರಾವ್‌ ಬಿನ್ N. ರಾಮಪುಸಾದ್ - ಬಿನ್",
+      "translated": "Y.R. ಜನಾರ್ದನರಾವ್‌ ಬಿನ್ N. ರಾಮಪುಸಾದ್ - ಬಿನ್",
+      "ocr_confidence": 0.0,
+      "llm_confidence": 0.525,
+      "final_confidence": 0.1764,
+      "translation_valid": false,
+      "status": "rejected",
+      "retry_count": 2,
+      "reason": "The candidate 'Y.R. ಜನಾರ್ದನರಾವ್‌ ಬಿನ್ N. ರಾಮಪುಸಾದ್ - ಬಿನ್' is the most complete and plausible name for the 'father_name' field, as it combines both parts of the name and is from the merged cell directly below the header."
+    },
+    "khata_number": {
+      "field": "khata_number",
+      "header_text": "ಖಾತೆ",
+      "value": "96",
+      "alternatives": [
+        "0",
+        "null"
+      ],
+      "raw_kannada": null,
+      "translated": "96",
+      "ocr_confidence": 0.9844214916229248,
+      "llm_confidence": 0.984,
+      "final_confidence": 0.9841685966491699,
+      "translation_valid": true,
+      "status": "accepted",
+      "retry_count": 0,
+      "reason": "The candidate '96' has the highest OCR confidence and is the most plausible khata number based on typical values in property documents. The other candidates either represent labels or are less relevant."
+    }
+  },
+  "stamps": [
+    {
+      "bbox": {
+        "x1": 332,
+        "y1": 0,
+        "x2": 606,
+        "y2": 153
+      },
+      "text": "11F99367DA4595B ತಾಲೂಕು : ಯಲಹಂಕ ಹೋಬಳಿ : : ಎಕರೆ ಗುಂಟೆ 8 4. ಕಂದಾಯ 2.20.00.00 ( ಅ ) ಭೂ ಕಂದಾಯ 0.00.00.00 ( ಬ ) ಜೋಡಿ",
+      "blob_ids": [
+        "b1",
+        "b7",
+        "b8",
+        "b14",
+        "b15",
+        "b21",
+        "b22",
+        "b35",
+        "b36"
+      ]
+    },
+    {
+      "bbox": {
+        "x1": 150,
+        "y1": 0,
+        "x2": 412,
+        "y2": 144
+      },
+      "text": "2 2 ಗ್ರಾಮ ನಮೂನೆ ತಾಲೂಕು ಮೊಹರು 3. ಖೇತುವಾರು ಒಟ್ಟು ವಿಸ್ತೀರ್ಣ ಫೂಟ್ ಖರಾಬ್ ( ಅ )",
+      "blob_ids": [
+        "b0",
+        "b4",
+        "b6",
+        "b13",
+        "b33",
+        "b34"
+      ]
+    },
+    {
+      "bbox": {
+        "x1": 0,
+        "y1": 731,
+        "x2": 87,
+        "y2": 867
+      },
+      "text": "",
+      "blob_ids": []
+    }
+  ]
+}

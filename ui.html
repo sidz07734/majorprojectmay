@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Khata Verification System</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { font-family: 'Inter', sans-serif; }
+
+    .card {
+      background: white;
+      border-radius: 16px;
+      border: 1px solid #e2e8f0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.06), 0 4px 16px rgba(0,0,0,0.04);
+      overflow: hidden;
+    }
+
+    .upload-zone {
+      border: 2px dashed #cbd5e1;
+      border-radius: 12px;
+      transition: all 0.2s;
+      cursor: pointer;
+      user-select: none;
+    }
+    .upload-zone:hover { border-color: #818cf8; background: #f5f3ff; }
+    .upload-zone.drag-over { border-color: #6366f1; background: #eef2ff; }
+    .upload-zone.has-file { border-color: #86efac; background: #f0fdf4; border-style: solid; }
+
+    .spinner {
+      width: 18px; height: 18px;
+      border: 2px solid #e2e8f0;
+      border-top-color: #6366f1;
+      border-radius: 50%;
+      animation: spin 0.7s linear infinite;
+      display: inline-block; flex-shrink: 0;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    .conf-high  { background: #dcfce7; color: #16a34a; }
+    .conf-med   { background: #fef9c3; color: #b45309; }
+    .conf-low   { background: #fee2e2; color: #dc2626; }
+
+    /* Region-class palette */
+    .cls-chip { padding:1px 8px; border-radius:9999px; font-size:10px; font-weight:600; letter-spacing:.02em; }
+    .cls-handwritten { background:rgba(59,130,246,.14);  color:#1d4ed8; }
+    .cls-printed     { background:rgba(16,185,129,.14);  color:#047857; }
+    .cls-signature   { background:rgba(168,85,247,.14);  color:#7e22ce; }
+    .cls-stamp       { background:rgba(239,68,68,.14);   color:#b91c1c; }
+
+    /* Image overlay boxes */
+    #khata-overlay { position:absolute; inset:0; pointer-events:none; }
+    .ov-box {
+      position:absolute; box-sizing:border-box; border-radius:4px;
+      transition: box-shadow .15s, transform .15s;
+    }
+    .ov-box.cls-handwritten { border:2px solid #3b82f6; background:rgba(59,130,246,.12); }
+    .ov-box.cls-printed     { border:2px solid #10b981; background:rgba(16,185,129,.12); }
+    .ov-box.cls-signature   { border:2px solid #a855f7; background:rgba(168,85,247,.12); }
+    .ov-box.cls-stamp       { border:2px solid #ef4444; background:rgba(239,68,68,.12); }
+    .ov-box.highlighted     { box-shadow:0 0 0 3px rgba(251,191,36,.6); transform:scale(1.02); z-index:5; }
+    .ov-label {
+      position:absolute; top:-9px; left:6px; font-size:10px; font-weight:700;
+      background:#fff; padding:0 4px; border-radius:3px; color:#334155;
+      white-space:nowrap;
+    }
+
+    .field-row { cursor:pointer; }
+    .field-row.active { background:#eef2ff; }
+
+    .row-match    { background: #f0fdf4; }
+    .row-mismatch { background: #fff1f2; }
+
+    #svg-container svg { width: 100%; height: auto; max-height: 300px; }
+    #svg-container .plot-area {
+      cursor: pointer; fill: rgba(0,0,0,0);
+      stroke: #22c55e; stroke-width: 1.5;
+      transition: all 0.15s;
+    }
+    #svg-container .plot-area:hover { fill: rgba(99,102,241,0.15); stroke: #6366f1; stroke-width: 2.5; }
+    #svg-container .plot-area.highlighted { fill: rgba(245,158,11,0.22); stroke: #f59e0b; stroke-width: 3; }
+    #svg-container text { pointer-events: none; font-weight: 600; }
+
+    .step-dot {
+      width: 28px; height: 28px; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 12px; font-weight: 700; flex-shrink: 0;
+    }
+
+    .tab-btn { transition: all 0.15s; }
+    .tab-btn.active { background: white; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+  </style>
+</head>
+<body class="bg-slate-50 min-h-screen text-slate-800">
+
+<!-- Hidden file inputs (NOT inside labels) -->
+<input id="khata-file-input" type="file" accept="image/*" class="hidden" />
+<input id="layout-file-input" type="file" accept="image/*" class="hidden" />
+
+<!-- ═══ HEADER ═══════════════════════════════════════════════════════════ -->
+<header class="bg-white border-b border-slate-200">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex items-center gap-4">
+    <div class="w-10 h-10 rounded-xl bg-indigo-600 flex items-center justify-center text-white text-lg">🏠</div>
+    <div>
+      <h1 class="text-lg font-bold text-slate-900 leading-none">Khata Verification System</h1>
+      <p class="text-xs text-slate-400 mt-0.5">Extract · Analyze · Cross-validate property records</p>
+    </div>
+
+    <!-- Step progress -->
+    <div class="ml-auto flex items-center gap-2 text-xs text-slate-500">
+      <div id="step1-dot" class="step-dot bg-indigo-100 text-indigo-600">1</div>
+      <span class="hidden sm:inline">Khata</span>
+      <div class="w-6 h-px bg-slate-200"></div>
+      <div id="step2-dot" class="step-dot bg-slate-100 text-slate-400">2</div>
+      <span class="hidden sm:inline">Layout</span>
+      <div class="w-6 h-px bg-slate-200"></div>
+      <div id="step3-dot" class="step-dot bg-slate-100 text-slate-400">3</div>
+      <span class="hidden sm:inline">Verify</span>
+    </div>
+  </div>
+</header>
+
+<!-- ═══ MAIN ══════════════════════════════════════════════════════════════ -->
+<main class="max-w-7xl mx-auto p-6 space-y-5">
+
+  <!-- Two upload columns -->
+  <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+
+    <!-- ── KHATA PANEL ─────────────────────────────────────────────── -->
+    <div class="card flex flex-col">
+      <!-- Card header -->
+      <div class="px-5 py-3.5 border-b border-slate-100 flex items-center justify-between">
+        <div class="flex items-center gap-2.5">
+          <div class="w-7 h-7 rounded-lg bg-violet-100 text-violet-600 flex items-center justify-center text-sm">📄</div>
+          <span class="font-semibold text-slate-800">Khata Document</span>
+        </div>
+        <span id="khata-status-badge" class="hidden text-xs font-semibold px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-700">✓ Extracted</span>
+      </div>
+
+      <div class="p-5 flex flex-col gap-4 flex-1">
+        <!-- Drop zone -->
+        <div id="khata-zone" class="upload-zone p-6 flex flex-col items-center gap-2 text-center">
+          <div id="khata-zone-icon" class="text-3xl">📑</div>
+          <div>
+            <p id="khata-zone-title" class="text-sm font-medium text-slate-700">Drop a khata image or click to browse</p>
+            <p class="text-xs text-slate-400 mt-0.5">JPG · PNG · any image format</p>
+          </div>
+          <button onclick="document.getElementById('khata-file-input').click()"
+            class="mt-1 text-xs font-medium text-indigo-600 border border-indigo-200 bg-indigo-50 hover:bg-indigo-100 px-3 py-1.5 rounded-lg transition-colors">
+            Browse file
+          </button>
+        </div>
+
+        <!-- Loading state -->
+        <div id="khata-loading" class="hidden items-center gap-3 bg-indigo-50 rounded-xl px-4 py-3">
+          <div class="spinner"></div>
+          <div>
+            <p class="text-sm font-medium text-indigo-700">Extracting fields…</p>
+            <p class="text-xs text-indigo-400">Google Vision OCR + OpenAI mapping</p>
+          </div>
+        </div>
+
+        <!-- Error state -->
+        <div id="khata-error" class="hidden bg-red-50 border border-red-100 rounded-xl px-4 py-3 text-sm text-red-700"></div>
+
+        <!-- Results -->
+        <div id="khata-results" class="hidden flex-1 flex flex-col gap-3">
+          <!-- Stats row -->
+          <div id="khata-stats" class="flex gap-2 flex-wrap"></div>
+          <!-- Image preview with classification overlays -->
+          <div id="khata-image-wrap" class="hidden rounded-xl border border-slate-100 overflow-hidden bg-slate-50">
+            <div id="khata-image-frame" class="relative">
+              <img id="khata-image" class="block w-full" />
+              <div id="khata-overlay"></div>
+            </div>
+            <div id="khata-legend" class="flex flex-wrap gap-2 px-3 py-2 text-xs bg-white border-t border-slate-100"></div>
+          </div>
+          <!-- Field list -->
+          <div id="khata-fields-list" class="rounded-xl border border-slate-100 overflow-hidden text-sm divide-y divide-slate-50"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── LAYOUT PANEL ────────────────────────────────────────────── -->
+    <div class="card flex flex-col">
+      <div class="px-5 py-3.5 border-b border-slate-100 flex items-center justify-between">
+        <div class="flex items-center gap-2.5">
+          <div class="w-7 h-7 rounded-lg bg-teal-100 text-teal-600 flex items-center justify-center text-sm">🗺️</div>
+          <span class="font-semibold text-slate-800">Plot Layout</span>
+        </div>
+        <span id="layout-status-badge" class="hidden text-xs font-semibold px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-700">✓ Analyzed</span>
+      </div>
+
+      <div class="p-5 flex flex-col gap-4 flex-1">
+        <div id="layout-zone" class="upload-zone p-6 flex flex-col items-center gap-2 text-center">
+          <div class="text-3xl">🏘️</div>
+          <div>
+            <p class="text-sm font-medium text-slate-700">Drop a plot layout image or click to browse</p>
+            <p class="text-xs text-slate-400 mt-0.5">EasyOCR initialises on first run (~30 s)</p>
+          </div>
+          <button onclick="document.getElementById('layout-file-input').click()"
+            class="mt-1 text-xs font-medium text-teal-600 border border-teal-200 bg-teal-50 hover:bg-teal-100 px-3 py-1.5 rounded-lg transition-colors">
+            Browse file
+          </button>
+        </div>
+
+        <div id="layout-loading" class="hidden items-center gap-3 bg-teal-50 rounded-xl px-4 py-3">
+          <div class="spinner" style="border-top-color:#0d9488"></div>
+          <div>
+            <p class="text-sm font-medium text-teal-700">Detecting plots…</p>
+            <p class="text-xs text-teal-400">EasyOCR + OpenCV contour analysis</p>
+          </div>
+        </div>
+
+        <div id="layout-error" class="hidden bg-red-50 border border-red-100 rounded-xl px-4 py-3 text-sm text-red-700"></div>
+
+        <div id="layout-results" class="hidden flex-1 flex flex-col gap-3">
+          <p id="layout-count" class="text-sm font-medium text-slate-600"></p>
+          <div id="svg-container" class="rounded-xl border border-slate-100 overflow-auto bg-white" style="max-height:300px;"></div>
+          <p class="text-xs text-slate-400">💡 Click a plot in the map to verify it against the khata</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── VERIFICATION PANEL ──────────────────────────────────────── -->
+  <div id="verify-panel" class="hidden card">
+    <!-- Header -->
+    <div class="px-5 py-3.5 border-b border-slate-100 flex items-center justify-between flex-wrap gap-3">
+      <div class="flex items-center gap-2.5">
+        <div class="w-7 h-7 rounded-lg bg-amber-100 text-amber-600 flex items-center justify-center text-sm">🔍</div>
+        <span class="font-semibold text-slate-800">Verification</span>
+        <span id="verify-plot-chip" class="hidden text-xs font-semibold px-2 py-0.5 rounded-full bg-slate-100 text-slate-600"></span>
+      </div>
+      <div class="flex items-center gap-2">
+        <label class="text-xs text-slate-500 font-medium">Plot #</label>
+        <input id="plot-number-input" type="number" min="1" placeholder="auto"
+          class="w-20 text-xs border border-slate-200 rounded-lg px-2 py-1.5 focus:outline-none focus:ring-2 focus:ring-indigo-400" />
+        <button id="reverify-btn"
+          class="text-xs font-semibold bg-indigo-600 hover:bg-indigo-700 text-white px-3 py-1.5 rounded-lg transition-colors">
+          Re-verify
+        </button>
+      </div>
+    </div>
+
+    <div class="p-5 space-y-5">
+      <!-- Verify loading -->
+      <div id="verify-loading" class="hidden items-center gap-3 bg-amber-50 rounded-xl px-4 py-3">
+        <div class="spinner" style="border-top-color:#d97706"></div>
+        <p class="text-sm font-medium text-amber-700">Comparing fields…</p>
+      </div>
+      <div id="verify-error" class="hidden bg-red-50 border border-red-100 rounded-xl px-4 py-3 text-sm text-red-700"></div>
+
+      <!-- Score cards -->
+      <div id="verify-score" class="hidden grid grid-cols-2 sm:grid-cols-4 gap-3">
+        <div id="score-main" class="col-span-2 sm:col-span-1 rounded-xl p-4 flex flex-col items-center justify-center text-center bg-slate-50 border border-slate-100">
+          <p class="text-3xl font-bold" id="score-fraction"></p>
+          <p class="text-xs text-slate-500 mt-1">Overall Score</p>
+        </div>
+        <div class="rounded-xl p-4 bg-emerald-50 border border-emerald-100 text-center">
+          <p class="text-2xl font-bold text-emerald-600" id="score-matched">—</p>
+          <p class="text-xs text-emerald-600 mt-1">Matched</p>
+        </div>
+        <div class="rounded-xl p-4 bg-red-50 border border-red-100 text-center">
+          <p class="text-2xl font-bold text-red-500" id="score-mismatched">—</p>
+          <p class="text-xs text-red-500 mt-1">Mismatched</p>
+        </div>
+        <div class="rounded-xl p-4 bg-slate-50 border border-slate-200 text-center">
+          <p class="text-2xl font-bold text-slate-400" id="score-missing">—</p>
+          <p class="text-xs text-slate-400 mt-1">No Data</p>
+        </div>
+      </div>
+
+      <!-- Results grid: table left, owner info right -->
+      <div id="verify-body" class="hidden grid grid-cols-1 lg:grid-cols-3 gap-5">
+
+        <!-- Verification table -->
+        <div class="lg:col-span-2">
+          <h3 class="text-xs font-semibold text-slate-400 uppercase tracking-widest mb-2">Field Comparison</h3>
+          <div class="rounded-xl border border-slate-100 overflow-hidden">
+            <table class="w-full text-sm">
+              <thead>
+                <tr class="bg-slate-50 text-slate-400 text-xs uppercase tracking-wide">
+                  <th class="px-4 py-2.5 text-left font-semibold">Field</th>
+                  <th class="px-4 py-2.5 text-left font-semibold">Khata</th>
+                  <th class="px-4 py-2.5 text-left font-semibold">Layout</th>
+                  <th class="px-4 py-2.5 text-center font-semibold w-28">Status</th>
+                </tr>
+              </thead>
+              <tbody id="verify-tbody" class="divide-y divide-slate-50"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Owner info sidebar -->
+        <div id="owner-section" class="hidden">
+          <h3 class="text-xs font-semibold text-slate-400 uppercase tracking-widest mb-2">Owner Info</h3>
+          <div id="owner-fields" class="space-y-2"></div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<script>
+// ── State ──────────────────────────────────────────────────────────────
+let khataFields = null;
+let plotData = null;
+
+// ── File input wiring (inputs are NOT inside labels) ──────────────────
+document.getElementById('khata-file-input').addEventListener('change', e => {
+  if (e.target.files[0]) uploadKhata(e.target.files[0]);
+});
+document.getElementById('layout-file-input').addEventListener('change', e => {
+  if (e.target.files[0]) uploadLayout(e.target.files[0]);
+});
+
+// Drag-and-drop for khata zone
+setupDrop('khata-zone', 'khata-file-input', uploadKhata);
+setupDrop('layout-zone', 'layout-file-input', uploadLayout);
+
+// Re-verify button
+document.getElementById('reverify-btn').addEventListener('click', () => {
+  if (khataFields && plotData) runVerify();
+});
+
+function setupDrop(zoneId, inputId, handler) {
+  const zone = document.getElementById(zoneId);
+  zone.addEventListener('dragover', e => { e.preventDefault(); zone.classList.add('drag-over'); });
+  zone.addEventListener('dragleave', () => zone.classList.remove('drag-over'));
+  zone.addEventListener('drop', e => {
+    e.preventDefault();
+    zone.classList.remove('drag-over');
+    if (e.dataTransfer.files[0]) handler(e.dataTransfer.files[0]);
+  });
+}
+
+// ── Khata upload ───────────────────────────────────────────────────────
+async function uploadKhata(file) {
+  setStep(1, 'active');
+  hideAll('khata-loading', 'khata-error', 'khata-results');
+  show('khata-loading');
+
+  const zone = document.getElementById('khata-zone');
+  zone.classList.add('has-file');
+  document.getElementById('khata-zone-title').textContent = file.name;
+
+  const form = new FormData();
+  form.append('image', file);
+
+  try {
+    const res = await fetch('/api/extract-khata', { method: 'POST', body: form });
+    const data = await res.json();
+    if (data.error) throw new Error(data.error);
+
+    khataFields = data.fields;
+    hide('khata-loading');
+    renderKhataResults(data, data.confidence || {});
+    setStep(1, 'done');
+    tryAutoVerify();
+  } catch (err) {
+    hide('khata-loading');
+    showErr('khata-error', err.message);
+    setStep(1, 'error');
+  }
+}
+
+function renderKhataResults(data, conf) {
+  const fields = data.fields || {};
+  const regions = data.regions || [];
+  const LABELS = {
+    owner_name:'Owner Name', father_name:'Father / Husband', khata_number:'Khata No.',
+    plot_number:'Plot No.', site_number:'Site No.', survey_number:'Survey No.',
+    dimensions:'Dimensions', area:'Area',
+    north:'North', south:'South', east:'East', west:'West',
+    village:'Village', hobli:'Hobli', taluk:'Taluk', district:'District',
+    ward_number:'Ward No.', address:'Address', property_use:'Property Use',
+    registration_date:'Reg. Date',
+    signature:'Signature', stamp:'Stamp',
+  };
+  const CLS_LABEL = {
+    handwritten:'Handwritten', printed:'Printed',
+    signature:'Signature', stamp:'Stamp',
+  };
+
+  // field -> class lookup from regions
+  const fieldClass = {};
+  for (const r of regions) fieldClass[r.field] = r.class;
+
+  // Stats
+  const total = Object.keys(fields).length;
+  const highConf = Object.values(conf).filter(c => c >= 0.8).length;
+  const stats = document.getElementById('khata-stats');
+  stats.innerHTML = `
+    <span class="text-xs font-medium px-2.5 py-1 rounded-full bg-indigo-100 text-indigo-700">${total} fields found</span>
+    <span class="text-xs font-medium px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-700">${highConf} high confidence</span>`;
+  if (data.template_id) {
+    stats.innerHTML += `<span class="text-xs font-medium px-2.5 py-1 rounded-full bg-slate-100 text-slate-600">Template: ${data.template_id}</span>`;
+  }
+
+  // Image + overlay (only if we have an image + regions)
+  const wrap = document.getElementById('khata-image-wrap');
+  const overlay = document.getElementById('khata-overlay');
+  const legend = document.getElementById('khata-legend');
+  overlay.innerHTML = '';
+  legend.innerHTML = '';
+  if (data.image_b64 && regions.length) {
+    const img = document.getElementById('khata-image');
+    img.src = `data:${data.image_mime || 'image/jpeg'};base64,${data.image_b64}`;
+    for (const r of regions) {
+      const [x1, y1, x2, y2] = r.bbox_pct;
+      const box = document.createElement('div');
+      box.className = `ov-box cls-${r.class}`;
+      box.dataset.field = r.field;
+      box.style.left   = (x1 * 100) + '%';
+      box.style.top    = (y1 * 100) + '%';
+      box.style.width  = ((x2 - x1) * 100) + '%';
+      box.style.height = ((y2 - y1) * 100) + '%';
+      box.innerHTML = `<span class="ov-label">${LABELS[r.field] || r.field}</span>`;
+      overlay.appendChild(box);
+    }
+    const classesPresent = [...new Set(regions.map(r => r.class))];
+    legend.innerHTML = classesPresent.map(c =>
+      `<span class="cls-chip cls-${c}">${CLS_LABEL[c] || c}</span>`
+    ).join('');
+    wrap.classList.remove('hidden');
+  } else {
+    wrap.classList.add('hidden');
+  }
+
+  // Field list
+  const list = document.getElementById('khata-fields-list');
+  list.innerHTML = '';
+  for (const [key, val] of Object.entries(fields)) {
+    const c = conf[key] ?? 0;
+    const cls = c >= 0.8 ? 'conf-high' : c >= 0.5 ? 'conf-med' : 'conf-low';
+    const klass = fieldClass[key];
+    const chip = klass
+      ? `<span class="cls-chip cls-${klass} shrink-0">${CLS_LABEL[klass] || klass}</span>`
+      : '';
+    list.innerHTML += `
+      <div class="field-row flex items-center gap-2 px-4 py-2.5 hover:bg-slate-50 transition-colors" data-field="${key}">
+        <span class="text-slate-400 text-xs w-28 shrink-0">${LABELS[key] || key}</span>
+        <span class="font-medium text-slate-800 flex-1 min-w-0 truncate text-xs" title="${val}">${val}</span>
+        ${chip}
+        <span class="text-xs font-semibold px-2 py-0.5 rounded-full shrink-0 ${cls}">${Math.round(c*100)}%</span>
+      </div>`;
+  }
+
+  // Field-row click → highlight matching overlay box
+  list.querySelectorAll('.field-row').forEach(row => {
+    row.addEventListener('click', () => {
+      const field = row.dataset.field;
+      list.querySelectorAll('.field-row').forEach(r => r.classList.toggle('active', r === row));
+      overlay.querySelectorAll('.ov-box').forEach(b => {
+        b.classList.toggle('highlighted', b.dataset.field === field);
+      });
+    });
+  });
+
+  show('khata-status-badge');
+  show('khata-results');
+}
+
+// ── Layout upload ──────────────────────────────────────────────────────
+async function uploadLayout(file) {
+  setStep(2, 'active');
+  hideAll('layout-loading', 'layout-error', 'layout-results');
+  show('layout-loading');
+
+  const zone = document.getElementById('layout-zone');
+  zone.classList.add('has-file');
+
+  const form = new FormData();
+  form.append('image', file);
+
+  try {
+    const res = await fetch('/api/extract-layout', { method: 'POST', body: form });
+    const data = await res.json();
+    if (data.error) throw new Error(data.error);
+
+    plotData = data.plots;
+    hide('layout-loading');
+    renderLayoutResults(data);
+    setStep(2, 'done');
+    tryAutoVerify();
+  } catch (err) {
+    hide('layout-loading');
+    showErr('layout-error', err.message);
+    setStep(2, 'error');
+  }
+}
+
+function renderLayoutResults(data) {
+  document.getElementById('layout-count').innerHTML =
+    `<span class="font-semibold text-teal-700">${data.count}</span> plots detected`;
+
+  const svgWrap = document.getElementById('svg-container');
+  if (data.svg) {
+    svgWrap.innerHTML = data.svg;
+    svgWrap.querySelectorAll('.plot-area, rect[id^="plot_"]').forEach(el => {
+      el.addEventListener('click', () => {
+        const num = parseInt(el.id.replace('plot_', ''));
+        if (!isNaN(num)) {
+          document.getElementById('plot-number-input').value = num;
+          highlightPlot(num);
+          if (khataFields) runVerify(num);
+        }
+      });
+    });
+  } else {
+    svgWrap.innerHTML = `<p class="text-xs text-slate-400 p-6 text-center">No SVG available</p>`;
+  }
+  show('layout-status-badge');
+  show('layout-results');
+}
+
+function highlightPlot(num) {
+  document.querySelectorAll('#svg-container .plot-area, #svg-container rect[id^="plot_"]')
+    .forEach(el => el.classList.remove('highlighted'));
+  const el = document.getElementById(`plot_${num}`);
+  if (el) { el.classList.add('highlighted'); el.scrollIntoView({ behavior:'smooth', block:'nearest' }); }
+}
+
+// ── Verify ─────────────────────────────────────────────────────────────
+function tryAutoVerify() {
+  if (khataFields && plotData) runVerify();
+}
+
+async function runVerify(overrideNum) {
+  setStep(3, 'active');
+  show('verify-panel');
+  hideAll('verify-loading', 'verify-error', 'verify-score', 'verify-body');
+  show('verify-loading');
+
+  const plotNumber = overrideNum
+    ?? (parseInt(document.getElementById('plot-number-input').value) || undefined);
+
+  try {
+    const res = await fetch('/api/verify', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({ khata_fields: khataFields, plot_data: plotData, plot_number: plotNumber }),
+    });
+    const result = await res.json();
+    hide('verify-loading');
+    renderVerifyResults(result);
+  } catch (err) {
+    hide('verify-loading');
+    showErr('verify-error', err.message);
+    setStep(3, 'error');
+  }
+}
+
+function renderVerifyResults(result) {
+  if (result.error && !result.verification) {
+    let msg = result.error;
+    if (result.available_plots?.length)
+      msg += `<br><span class="text-slate-500 text-xs">Available plots: ${result.available_plots.slice(0,20).join(', ')}${result.available_plots.length>20?'…':''}</span>`;
+    showErr('verify-error', msg);
+    setStep(3, 'error');
+    return;
+  }
+
+  // Plot chip
+  if (result.plot_number) {
+    const chip = document.getElementById('verify-plot-chip');
+    chip.textContent = `Plot #${result.plot_number}`;
+    show('verify-plot-chip');
+    highlightPlot(result.plot_number);
+  }
+
+  // Score
+  const s = result.summary || {};
+  const [matched, total] = (s.score || '0/0').split('/').map(Number);
+  const pct = total > 0 ? Math.round(matched / total * 100) : 0;
+  const scoreColor = pct >= 80 ? '#16a34a' : pct >= 50 ? '#d97706' : '#dc2626';
+  document.getElementById('score-fraction').innerHTML =
+    `<span style="color:${scoreColor}">${s.score ?? '—'}</span>`;
+  document.getElementById('score-matched').textContent = s.matched ?? '—';
+  document.getElementById('score-mismatched').textContent = s.mismatched ?? '—';
+  document.getElementById('score-missing').textContent = s.missing_data ?? '—';
+  show('verify-score');
+  setStep(3, pct >= 80 ? 'done' : pct >= 50 ? 'warn' : 'error');
+
+  // Comparison table
+  const tbody = document.getElementById('verify-tbody');
+  tbody.innerHTML = '';
+  const LABELS = {
+    north:'North boundary', south:'South boundary',
+    east:'East boundary', west:'West boundary',
+    east_west:'East–West dimension', north_south:'North–South dimension',
+  };
+  const v = result.verification || {};
+  const rows = [...Object.entries(v.boundaries||{}), ...Object.entries(v.dimensions||{})];
+
+  for (const [field, d] of rows) {
+    const hasData = d.khata != null && d.layout != null;
+    let badge, rowCls;
+    if (!hasData) {
+      badge = `<span class="text-xs font-semibold px-2 py-0.5 rounded-full bg-slate-100 text-slate-400">⚪ No data</span>`;
+      rowCls = '';
+    } else if (d.match) {
+      badge = `<span class="text-xs font-semibold px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-700">✓ Match</span>`;
+      rowCls = 'row-match';
+    } else {
+      badge = `<span class="text-xs font-semibold px-2 py-0.5 rounded-full bg-red-100 text-red-600">✗ Mismatch</span>`;
+      rowCls = 'row-mismatch';
+    }
+    tbody.innerHTML += `
+      <tr class="${rowCls}">
+        <td class="px-4 py-3 font-medium text-slate-700 text-sm">${LABELS[field]||field}</td>
+        <td class="px-4 py-3 text-slate-600 text-sm">${d.khata ?? '<span class="text-slate-300">—</span>'}</td>
+        <td class="px-4 py-3 text-slate-600 text-sm">${d.layout ?? '<span class="text-slate-300">—</span>'}</td>
+        <td class="px-4 py-3 text-center">${badge}</td>
+      </tr>`;
+  }
+
+  // Owner info
+  const owner = result.owner_info || {};
+  const OWNER_LABELS = {
+    owner_name:'Owner', father_name:'Father / Husband', khata_number:'Khata No.',
+    ward_number:'Ward', village:'Village', hobli:'Hobli',
+    district:'District', taluk:'Taluk', address:'Address',
+    property_use:'Property Use', registration_date:'Reg. Date',
+  };
+  if (Object.keys(owner).length) {
+    const wrap = document.getElementById('owner-fields');
+    wrap.innerHTML = '';
+    for (const [k, v] of Object.entries(owner)) {
+      wrap.innerHTML += `
+        <div class="rounded-xl bg-slate-50 border border-slate-100 px-3.5 py-3">
+          <p class="text-xs text-slate-400 font-medium">${OWNER_LABELS[k]||k}</p>
+          <p class="text-sm font-semibold text-slate-800 mt-0.5 break-words">${v}</p>
+        </div>`;
+    }
+    show('owner-section');
+  }
+
+  show('verify-body');
+}
+
+// ── Step progress dots ─────────────────────────────────────────────────
+function setStep(n, state) {
+  const el = document.getElementById(`step${n}-dot`);
+  const colors = {
+    idle:   'bg-slate-100 text-slate-400',
+    active: 'bg-indigo-100 text-indigo-600',
+    done:   'bg-emerald-500 text-white',
+    warn:   'bg-amber-400 text-white',
+    error:  'bg-red-500 text-white',
+  };
+  el.className = `step-dot ${colors[state] || colors.idle}`;
+}
+
+// ── Helpers ────────────────────────────────────────────────────────────
+function show(id)    { document.getElementById(id)?.classList.remove('hidden'); }
+function hide(id)    { document.getElementById(id)?.classList.add('hidden'); }
+function hideAll(...ids) { ids.forEach(hide); }
+function showErr(id, msg) {
+  const el = document.getElementById(id);
+  if (!el) return;
+  el.innerHTML = `<span class="font-semibold">Error:</span> ${msg}`;
+  el.classList.remove('hidden');
+}
+</script>
+</body>
+</html>

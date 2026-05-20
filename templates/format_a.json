@@ -1,0 +1,23 @@
+{
+  "template_id": "format_a",
+  "description": "BBMP Form III (Bhattarayanapura) — handwritten landscape khata with table, circular stamp, signature.",
+  "match": {
+    "min_aspect": 1.35,
+    "max_aspect": 1.85,
+    "must_contain_kannada": []
+  },
+  "regions": [
+    { "field": "title",             "class": "printed",     "bbox_pct": [0.32, 0.02, 0.70, 0.08] },
+    { "field": "form_number_right", "class": "handwritten", "bbox_pct": [0.85, 0.03, 0.97, 0.14] },
+    { "field": "village",           "class": "handwritten", "bbox_pct": [0.05, 0.05, 0.20, 0.14] },
+    { "field": "date",              "class": "handwritten", "bbox_pct": [0.33, 0.10, 0.48, 0.16] },
+    { "field": "table_headers_top", "class": "printed",     "bbox_pct": [0.05, 0.17, 0.97, 0.25] },
+    { "field": "plot_number",       "class": "handwritten", "bbox_pct": [0.07, 0.27, 0.18, 0.38] },
+    { "field": "dimensions",        "class": "handwritten", "bbox_pct": [0.24, 0.28, 0.34, 0.36] },
+    { "field": "owner_name",        "class": "handwritten", "bbox_pct": [0.34, 0.26, 0.51, 0.43] },
+    { "field": "table_headers_bot", "class": "printed",     "bbox_pct": [0.05, 0.43, 0.97, 0.52] },
+    { "field": "stamp",             "class": "stamp",       "bbox_pct": [0.30, 0.55, 0.45, 0.73] },
+    { "field": "registration_text", "class": "handwritten", "bbox_pct": [0.59, 0.55, 0.83, 0.78] },
+    { "field": "signature",         "class": "signature",   "bbox_pct": [0.83, 0.78, 0.98, 0.92] }
+  ]
+}

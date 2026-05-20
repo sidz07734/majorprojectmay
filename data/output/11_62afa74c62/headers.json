@@ -1,0 +1,38 @@
+[
+  {
+    "blob_id": "b10",
+    "original_text": "ಗ್ರಾಮ : :",
+    "canonical_field": "village",
+    "confidence": 0.95
+  },
+  {
+    "blob_id": "b24",
+    "original_text": "ಹೆಸರು",
+    "canonical_field": "owner_name",
+    "confidence": 0.95
+  },
+  {
+    "blob_id": "b6",
+    "original_text": "ತಾಲೂಕು ಮೊಹರು",
+    "canonical_field": "taluk",
+    "confidence": 0.8
+  },
+  {
+    "blob_id": "b17",
+    "original_text": "ವಿಸ್ತೀರ್ಣ",
+    "canonical_field": "area",
+    "confidence": 0.9
+  },
+  {
+    "blob_id": "b25",
+    "original_text": "ತಂದೆಯ ಹೆಸರು ಮತ್ತು ವಿಳಾಸ",
+    "canonical_field": "father_name",
+    "confidence": 0.9
+  },
+  {
+    "blob_id": "b18",
+    "original_text": "ಖಾತೆ",
+    "canonical_field": "khata_number",
+    "confidence": 0.7
+  }
+]

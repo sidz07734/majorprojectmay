@@ -1,0 +1,267 @@
+[
+  {
+    "id": "b0",
+    "text": "ಬ್ಯಾಟರಾಯನಪುರ ನಗರಸಭೆ, ಬೆಂಗಳೂರು - 92",
+    "translation": "Byatarayanapura Municipal Corporation, Bangalore - 92",
+    "role": "title"
+  },
+  {
+    "id": "b1",
+    "text": "MCECHS",
+    "translation": "MCECHS",
+    "role": "stamp"
+  },
+  {
+    "id": "b2",
+    "text": "ಆಸ್ತಿ ತೆರಿಗೆ ವಿವರ, ಸ್ವಯಂ ಘೋಷಿತ ಆಸ್ತಿತೆರಿಗೆ ಪದ್ಧತಿ, ಫಾರಂ ನಂ. III (ರೂಲ್.20)",
+    "translation": "Property Tax Details, Self-Declared Property Tax System, Form No. III (Rule 20)",
+    "role": "subtitle"
+  },
+  {
+    "id": "b3",
+    "text": "ವ್ಯಾಲ್ಯೂಂ",
+    "translation": "Vol.",
+    "role": "header"
+  },
+  {
+    "id": "b4",
+    "text": "4",
+    "translation": "4",
+    "role": "value",
+    "header_blob": "b3"
+  },
+  {
+    "id": "b5",
+    "text": "ಗ್ರಾಮ",
+    "translation": "Village",
+    "role": "header"
+  },
+  {
+    "id": "b6",
+    "text": "ಸಾಲು",
+    "translation": "Row",
+    "role": "header"
+  },
+  {
+    "id": "b7",
+    "text": "ವಾರ್ಡ್ ನಂ.",
+    "translation": "Ward No.",
+    "role": "header"
+  },
+  {
+    "id": "b8",
+    "text": "ಪುಟ ಸಂಖ್ಯೆ 90",
+    "translation": "Page No. 90",
+    "role": "header"
+  },
+  {
+    "id": "b9",
+    "text": "ಸಂಖ್ಯೆ.",
+    "translation": "No.",
+    "role": "header"
+  },
+  {
+    "id": "b10",
+    "text": "ನಿವೇಶನ ಸಂಖ್ಯೆ",
+    "translation": "Location No.",
+    "role": "header"
+  },
+  {
+    "id": "b11",
+    "text": "ಕಟ್ಟಡದ ನಂಬರು",
+    "translation": "Building No.",
+    "role": "header"
+  },
+  {
+    "id": "b12",
+    "text": "ಸ್ವತ್ತಿನ ವಿಸ್ತೀರ್ಣ",
+    "translation": "Property Area",
+    "role": "header"
+  },
+  {
+    "id": "b13",
+    "text": "ಮಾಲೀಕರ ಹೆಸರು",
+    "translation": "Owner's Name",
+    "role": "header"
+  },
+  {
+    "id": "b28",
+    "text": "MCECHS",
+    "translation": "MCECHS",
+    "role": "value",
+    "header_blob": "b13"
+  },
+  {
+    "id": "b29",
+    "text": "1560/1625/1367",
+    "translation": "1560/1625/1367",
+    "role": "value",
+    "header_blob": "b10"
+  },
+  {
+    "id": "b30",
+    "text": "60×40",
+    "translation": "60 x 40",
+    "role": "value",
+    "header_blob": "b12"
+  },
+  {
+    "id": "b32",
+    "text": "ಪೋನ್ನಪ್ಪ ನಾರಾಯಣರೆಡ್ಡಿ",
+    "translation": "Ponnappa Narayana Reddy",
+    "role": "value",
+    "header_blob": "b13"
+  },
+  {
+    "id": "b34",
+    "text": "ರೆಡ್ಡಿ",
+    "translation": "Reddy",
+    "role": "value",
+    "header_blob": "b13"
+  },
+  {
+    "id": "b35",
+    "text": "S/o P.N. Reddy",
+    "translation": "S/o P.N. Reddy",
+    "role": "value",
+    "header_blob": "b13"
+  },
+  {
+    "id": "b40",
+    "text": "ಆಸ್ತಿಯ ಉಪಯೋಗ",
+    "translation": "Property Use",
+    "role": "header"
+  },
+  {
+    "id": "b41",
+    "text": "ಬಾಡಿಗೆ",
+    "translation": "Rent",
+    "role": "header"
+  },
+  {
+    "id": "b42",
+    "text": "ಸಂದಾಯವಾದ ಆಸ್ತಿತೆರಿಗೆ",
+    "translation": "Payment Property Tax",
+    "role": "header"
+  },
+  {
+    "id": "b45",
+    "text": "ಸಂದಾಯವಾದ ದಿನಾಂಕ",
+    "translation": "Payment Date",
+    "role": "header"
+  },
+  {
+    "id": "b47",
+    "text": "ಪ್ರಕರಣದ 111ರಂತೆ ಹಕ್ಕು ವರ್ಗಾವಣೆ ನೋಟೀಸು",
+    "translation": "Date of Transfer Notice (Section 111)",
+    "role": "header"
+  },
+  {
+    "id": "b49",
+    "text": "ಅನುಭೋಗ",
+    "translation": "Use",
+    "role": "header"
+  },
+  {
+    "id": "b51",
+    "text": "ಬ್ಯಾಂಕಿನ ಹೆಸರು",
+    "translation": "Bank Name",
+    "role": "header"
+  },
+  {
+    "id": "b53",
+    "text": "ದಿನಾಂಕ : ಮತ್ತು ಹಕ್ಕು ವರ್ಗಾವಣೆ ಪಡೆದವರ ಹೆಸರು",
+    "translation": "Date and Name of Transferee",
+    "role": "header"
+  },
+  {
+    "id": "b55",
+    "text": "ಸ್ವಂತ",
+    "translation": "Own",
+    "role": "header"
+  },
+  {
+    "id": "b71",
+    "text": "aw :0 10 2309 ..25/10/04.200",
+    "translation": "aw :0 10 2309 ..25/10/04.200",
+    "role": "value",
+    "header_blob": "b47"
+  },
+  {
+    "id": "b72",
+    "text": "ಸ್ವಂತ",
+    "translation": "Self",
+    "role": "value",
+    "header_blob": "b40"
+  },
+  {
+    "id": "b73",
+    "text": "ಸ್ವಂತ",
+    "translation": "Self",
+    "role": "value",
+    "header_blob": "b55"
+  },
+  {
+    "id": "b75",
+    "text": "19/3 MCECHS",
+    "translation": "19/3 MCECHS",
+    "role": "value",
+    "header_blob": "b53"
+  },
+  {
+    "id": "b78",
+    "text": "7893/04-05",
+    "translation": "7893/04-05",
+    "role": "value",
+    "header_blob": "b53"
+  },
+  {
+    "id": "b81",
+    "text": "9/7/04",
+    "translation": "9/7/04",
+    "role": "value",
+    "header_blob": "b53"
+  },
+  {
+    "id": "b83",
+    "text": "ಅರ್ಜಿ ಸಲ್ಲಿಸಿದವರು :",
+    "translation": "Applicants:",
+    "role": "header"
+  },
+  {
+    "id": "b85",
+    "text": "ಅರ್ಜಿ ಸಲ್ಲಿಸಿದ ದಿನಾಂಕ :",
+    "translation": "Date of Application:",
+    "role": "header"
+  },
+  {
+    "id": "b86",
+    "text": "ಸಿದ್ಧಪಡಿಸಿದವರು :",
+    "translation": "Prepared by:",
+    "role": "header"
+  },
+  {
+    "id": "b87",
+    "text": "ಪರಿಶೀಲಿಸಿದವರು :",
+    "translation": "Reviewed by:",
+    "role": "header"
+  },
+  {
+    "id": "b88",
+    "text": "ಮುದ್ರೆ",
+    "translation": "Seal",
+    "role": "stamp"
+  },
+  {
+    "id": "b89",
+    "text": "ಹಂಚಿದ ದಿನಾಂಕ :",
+    "translation": "Date of Allotment:",
+    "role": "header"
+  },
+  {
+    "id": "b90",
+    "text": "ನಗರಸಭೆ ಬ್ಯಾಟರಾಯನಪುರ, ಬೆಂ-92",
+    "translation": "Municipal Council Byatarayanapura, Block-92",
+    "role": "footer"
+  }
+]

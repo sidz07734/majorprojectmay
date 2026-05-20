@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2778" height="1802" viewBox="0 0 2778 1802">
+<style>
+  .plot-area { fill: rgba(0,0,0,0); stroke: #00a000; stroke-width: 2; cursor: pointer; transition: all 0.18s ease; }
+  .plot-area:hover { fill: rgba(37, 99, 235, 0.12); stroke: #2563eb; stroke-width: 3.5; filter: drop-shadow(0 0 4px rgba(37, 99, 235, 0.35)); }
+  .plot-area.selected { fill: rgba(245, 158, 11, 0.14); stroke: #f59e0b; stroke-width: 4; }
+  .plot-label { pointer-events: none; user-select: none; font-family: Arial, sans-serif; font-weight: 600; }
+</style>
+<rect id="plot_76" class="plot-area" x="1501" y="1439" width="62" height="115" />
+<text class="plot-label" x="1505" y="1463" font-size="16" fill="#0055aa">76</text>
+<rect id="plot_77" class="plot-area" x="1437" y="1439" width="62" height="119" />
+<text class="plot-label" x="1441" y="1463" font-size="16" fill="#0055aa">77</text>
+<rect id="plot_78" class="plot-area" x="1373" y="1439" width="62" height="122" />
+<text class="plot-label" x="1377" y="1463" font-size="16" fill="#0055aa">78</text>
+<rect id="plot_79" class="plot-area" x="1309" y="1439" width="62" height="125" />
+<text class="plot-label" x="1313" y="1463" font-size="16" fill="#0055aa">79</text>
+<rect id="plot_80" class="plot-area" x="1245" y="1439" width="62" height="129" />
+<text class="plot-label" x="1249" y="1463" font-size="16" fill="#0055aa">80</text>
+<rect id="plot_81" class="plot-area" x="1177" y="1439" width="66" height="132" />
+<text class="plot-label" x="1181" y="1463" font-size="16" fill="#0055aa">81</text>
+<rect id="plot_82" class="plot-area" x="1097" y="1439" width="78" height="137" />
+<text class="plot-label" x="1101" y="1463" font-size="16" fill="#0055aa">82</text>
+<rect id="plot_83" class="plot-area" x="993" y="1439" width="102" height="142" />
+<text class="plot-label" x="997" y="1463" font-size="16" fill="#0055aa">83</text>
+<rect id="plot_84" class="plot-area" x="893" y="1439" width="98" height="147" />
+<text class="plot-label" x="897" y="1463" font-size="16" fill="#0055aa">84</text>
+<rect id="plot_85" class="plot-area" x="795" y="1439" width="96" height="153" />
+<text class="plot-label" x="799" y="1463" font-size="16" fill="#0055aa">85</text>
+<rect id="plot_86" class="plot-area" x="703" y="1439" width="90" height="157" />
+<text class="plot-label" x="707" y="1463" font-size="16" fill="#0055aa">86</text>
+<rect id="plot_87" class="plot-area" x="605" y="1439" width="96" height="163" />
+<text class="plot-label" x="609" y="1463" font-size="16" fill="#0055aa">87</text>
+<rect id="plot_88" class="plot-area" x="481" y="1439" width="122" height="169" />
+<text class="plot-label" x="485" y="1463" font-size="16" fill="#0055aa">88</text>
+<rect id="plot_10" class="plot-area" x="271" y="1375" width="104" height="124" />
+<text class="plot-label" x="275" y="1399" font-size="16" fill="#0055aa">10</text>
+<rect id="plot_39" class="plot-area" x="1451" y="1303" width="112" height="66" />
+<text class="plot-label" x="1455" y="1327" font-size="16" fill="#0055aa">39</text>
+<rect id="plot_38" class="plot-area" x="1452" y="1235" width="111" height="66" />
+<text class="plot-label" x="1456" y="1259" font-size="16" fill="#0055aa">38</text>
+<rect id="plot_1" class="plot-area" x="266" y="1209" width="112" height="164" />
+<text class="plot-label" x="270" y="1233" font-size="16" fill="#0055aa">1</text>
+<rect id="plot_37" class="plot-area" x="1452" y="1169" width="111" height="64" />
+<text class="plot-label" x="1456" y="1193" font-size="16" fill="#0055aa">37</text>
+<rect id="plot_36" class="plot-area" x="1453" y="1105" width="110" height="62" />
+<text class="plot-label" x="1457" y="1129" font-size="16" fill="#0055aa">36</text>
+<rect id="plot_2" class="plot-area" x="262" y="1037" width="119" height="170" />
+<text class="plot-label" x="266" y="1061" font-size="16" fill="#0055aa">2</text>
+<rect id="plot_35" class="plot-area" x="1454" y="981" width="109" height="122" />
+<text class="plot-label" x="1458" y="1005" font-size="16" fill="#0055aa">35</text>
+<rect id="plot_3" class="plot-area" x="260" y="957" width="122" height="80" />
+<text class="plot-label" x="264" y="981" font-size="16" fill="#0055aa">3</text>
+<rect id="plot_28" class="plot-area" x="1861" y="909" width="91" height="86" />
+<text class="plot-label" x="1865" y="933" font-size="16" fill="#0055aa">28</text>
+<rect id="plot_29" class="plot-area" x="1761" y="909" width="98" height="83" />
+<text class="plot-label" x="1765" y="933" font-size="16" fill="#0055aa">29</text>
+<rect id="plot_4" class="plot-area" x="258" y="871" width="126" height="86" />
+<text class="plot-label" x="262" y="895" font-size="16" fill="#0055aa">4</text>
+<rect id="plot_27" class="plot-area" x="1861" y="827" width="91" height="80" />
+<text class="plot-label" x="1865" y="851" font-size="16" fill="#0055aa">27</text>
+<rect id="plot_30" class="plot-area" x="1761" y="827" width="98" height="80" />
+<text class="plot-label" x="1765" y="851" font-size="16" fill="#0055aa">30</text>
+<rect id="plot_31" class="plot-area" x="1570" y="827" width="117" height="157" />
+<text class="plot-label" x="1574" y="851" font-size="16" fill="#0055aa">31</text>
+<rect id="plot_34" class="plot-area" x="1455" y="827" width="113" height="153" />
+<text class="plot-label" x="1459" y="851" font-size="16" fill="#0055aa">34</text>
+<rect id="plot_5" class="plot-area" x="256" y="787" width="129" height="84" />
+<text class="plot-label" x="260" y="811" font-size="16" fill="#0055aa">5</text>
+<rect id="plot_6" class="plot-area" x="253" y="699" width="134" height="86" />
+<text class="plot-label" x="257" y="723" font-size="16" fill="#0055aa">6</text>
+<rect id="plot_26" class="plot-area" x="1762" y="695" width="191" height="130" />
+<text class="plot-label" x="1766" y="719" font-size="16" fill="#0055aa">26</text>
+<rect id="plot_32" class="plot-area" x="1570" y="693" width="117" height="132" />
+<text class="plot-label" x="1574" y="717" font-size="16" fill="#0055aa">32</text>
+<rect id="plot_33" class="plot-area" x="1457" y="693" width="111" height="132" />
+<text class="plot-label" x="1461" y="717" font-size="16" fill="#0055aa">33</text>
+<rect id="plot_7" class="plot-area" x="252" y="627" width="136" height="70" />
+<text class="plot-label" x="256" y="651" font-size="16" fill="#0055aa">7</text>
+<rect id="plot_8" class="plot-area" x="249" y="535" width="141" height="92" />
+<text class="plot-label" x="253" y="559" font-size="16" fill="#0055aa">8</text>
+<rect id="plot_25" class="plot-area" x="1955" y="462" width="80" height="135" />
+<text class="plot-label" x="1959" y="486" font-size="16" fill="#0055aa">25</text>
+<rect id="plot_24" class="plot-area" x="1865" y="461" width="88" height="135" />
+<text class="plot-label" x="1869" y="485" font-size="16" fill="#0055aa">24</text>
+<rect id="plot_23" class="plot-area" x="1771" y="460" width="92" height="135" />
+<text class="plot-label" x="1775" y="484" font-size="16" fill="#0055aa">23</text>
+<rect id="plot_22" class="plot-area" x="1677" y="458" width="92" height="136" />
+<text class="plot-label" x="1681" y="482" font-size="16" fill="#0055aa">22</text>
+<rect id="plot_21" class="plot-area" x="1585" y="457" width="90" height="136" />
+<text class="plot-label" x="1589" y="481" font-size="16" fill="#0055aa">21</text>
+<rect id="plot_20" class="plot-area" x="1459" y="456" width="124" height="136" />
+<text class="plot-label" x="1463" y="480" font-size="16" fill="#0055aa">20</text>
+<rect id="plot_19" class="plot-area" x="1270" y="453" width="107" height="134" />
+<text class="plot-label" x="1274" y="477" font-size="16" fill="#0055aa">19</text>
+<rect id="plot_18" class="plot-area" x="1178" y="452" width="90" height="134" />
+<text class="plot-label" x="1182" y="476" font-size="16" fill="#0055aa">18</text>
+<rect id="plot_17" class="plot-area" x="1084" y="451" width="92" height="134" />
+<text class="plot-label" x="1088" y="475" font-size="16" fill="#0055aa">17</text>
+<rect id="plot_16" class="plot-area" x="990" y="450" width="92" height="135" />
+<text class="plot-label" x="994" y="474" font-size="16" fill="#0055aa">16</text>
+<rect id="plot_15" class="plot-area" x="898" y="449" width="90" height="135" />
+<text class="plot-label" x="902" y="473" font-size="16" fill="#0055aa">15</text>
+<rect id="plot_14" class="plot-area" x="803" y="447" width="95" height="136" />
+<text class="plot-label" x="807" y="471" font-size="16" fill="#0055aa">14</text>
+<rect id="plot_13" class="plot-area" x="710" y="446" width="91" height="136" />
+<text class="plot-label" x="714" y="470" font-size="16" fill="#0055aa">13</text>
+<rect id="plot_12" class="plot-area" x="613" y="445" width="95" height="136" />
+<text class="plot-label" x="617" y="469" font-size="16" fill="#0055aa">12</text>
+<rect id="plot_11" class="plot-area" x="499" y="444" width="112" height="136" />
+<text class="plot-label" x="503" y="468" font-size="16" fill="#0055aa">11</text>
+<rect id="plot_75" class="plot-area" x="1264" y="1233" width="111" height="132" />
+<text class="plot-label" x="1268" y="1257" font-size="16" fill="#0055aa">75</text>
+<rect id="plot_74" class="plot-area" x="1170" y="1232" width="92" height="133" />
+<text class="plot-label" x="1174" y="1256" font-size="16" fill="#0055aa">74</text>
+<rect id="plot_73" class="plot-area" x="1075" y="1231" width="93" height="134" />
+<text class="plot-label" x="1079" y="1255" font-size="16" fill="#0055aa">73</text>
+<rect id="plot_72" class="plot-area" x="983" y="1230" width="90" height="135" />
+<text class="plot-label" x="987" y="1254" font-size="16" fill="#0055aa">72</text>
+<rect id="plot_71" class="plot-area" x="888" y="1229" width="93" height="136" />
+<text class="plot-label" x="892" y="1253" font-size="16" fill="#0055aa">71</text>
+<rect id="plot_70" class="plot-area" x="791" y="1228" width="95" height="137" />
+<text class="plot-label" x="795" y="1252" font-size="16" fill="#0055aa">70</text>
+<rect id="plot_69" class="plot-area" x="702" y="1227" width="89" height="138" />
+<text class="plot-label" x="706" y="1251" font-size="16" fill="#0055aa">69</text>
+<rect id="plot_68" class="plot-area" x="606" y="1226" width="94" height="139" />
+<text class="plot-label" x="610" y="1250" font-size="16" fill="#0055aa">68</text>
+<rect id="plot_67" class="plot-area" x="481" y="1225" width="123" height="140" />
+<text class="plot-label" x="485" y="1249" font-size="16" fill="#0055aa">67</text>
+<rect id="plot_58" class="plot-area" x="1264" y="1094" width="111" height="139" />
+<text class="plot-label" x="1268" y="1118" font-size="16" fill="#0055aa">58</text>
+<rect id="plot_59" class="plot-area" x="1170" y="1093" width="92" height="139" />
+<text class="plot-label" x="1174" y="1117" font-size="16" fill="#0055aa">59</text>
+<rect id="plot_60" class="plot-area" x="1075" y="1091" width="93" height="140" />
+<text class="plot-label" x="1079" y="1115" font-size="16" fill="#0055aa">60</text>
+<rect id="plot_61" class="plot-area" x="983" y="1090" width="90" height="140" />
+<text class="plot-label" x="987" y="1114" font-size="16" fill="#0055aa">61</text>
+<rect id="plot_62" class="plot-area" x="888" y="1089" width="93" height="140" />
+<text class="plot-label" x="892" y="1113" font-size="16" fill="#0055aa">62</text>
+<rect id="plot_63" class="plot-area" x="792" y="1088" width="94" height="140" />
+<text class="plot-label" x="796" y="1112" font-size="16" fill="#0055aa">63</text>
+<rect id="plot_64" class="plot-area" x="702" y="1087" width="90" height="140" />
+<text class="plot-label" x="706" y="1111" font-size="16" fill="#0055aa">64</text>
+<rect id="plot_65" class="plot-area" x="606" y="1086" width="94" height="140" />
+<text class="plot-label" x="610" y="1110" font-size="16" fill="#0055aa">65</text>
+<rect id="plot_66" class="plot-area" x="481" y="1085" width="123" height="140" />
+<text class="plot-label" x="485" y="1109" font-size="16" fill="#0055aa">66</text>
+<rect id="plot_57" class="plot-area" x="1270" y="885" width="105" height="140" />
+<text class="plot-label" x="1274" y="909" font-size="16" fill="#0055aa">57</text>
+<rect id="plot_56" class="plot-area" x="1177" y="884" width="91" height="139" />
+<text class="plot-label" x="1181" y="908" font-size="16" fill="#0055aa">56</text>
+<rect id="plot_55" class="plot-area" x="1083" y="883" width="92" height="138" />
+<text class="plot-label" x="1087" y="907" font-size="16" fill="#0055aa">55</text>
+<rect id="plot_54" class="plot-area" x="988" y="881" width="93" height="138" />
+<text class="plot-label" x="992" y="905" font-size="16" fill="#0055aa">54</text>
+<rect id="plot_53" class="plot-area" x="895" y="880" width="91" height="137" />
+<text class="plot-label" x="899" y="904" font-size="16" fill="#0055aa">53</text>
+<rect id="plot_52" class="plot-area" x="798" y="879" width="95" height="136" />
+<text class="plot-label" x="802" y="903" font-size="16" fill="#0055aa">52</text>
+<rect id="plot_51" class="plot-area" x="705" y="878" width="92" height="135" />
+<text class="plot-label" x="709" y="902" font-size="16" fill="#0055aa">51</text>
+<rect id="plot_50" class="plot-area" x="611" y="876" width="92" height="135" />
+<text class="plot-label" x="615" y="900" font-size="16" fill="#0055aa">50</text>
+<rect id="plot_49" class="plot-area" x="499" y="875" width="111" height="134" />
+<text class="plot-label" x="503" y="899" font-size="16" fill="#0055aa">49</text>
+<rect id="plot_40" class="plot-area" x="1270" y="691" width="105" height="194" />
+<text class="plot-label" x="1274" y="715" font-size="16" fill="#0055aa">40</text>
+<rect id="plot_41" class="plot-area" x="1177" y="691" width="91" height="193" />
+<text class="plot-label" x="1181" y="715" font-size="16" fill="#0055aa">41</text>
+<rect id="plot_42" class="plot-area" x="1083" y="691" width="92" height="192" />
+<text class="plot-label" x="1087" y="715" font-size="16" fill="#0055aa">42</text>
+<rect id="plot_43" class="plot-area" x="988" y="691" width="93" height="190" />
+<text class="plot-label" x="992" y="715" font-size="16" fill="#0055aa">43</text>
+<rect id="plot_44" class="plot-area" x="895" y="691" width="91" height="189" />
+<text class="plot-label" x="899" y="715" font-size="16" fill="#0055aa">44</text>
+<rect id="plot_45" class="plot-area" x="799" y="691" width="94" height="188" />
+<text class="plot-label" x="803" y="715" font-size="16" fill="#0055aa">45</text>
+<rect id="plot_46" class="plot-area" x="705" y="691" width="93" height="186" />
+<text class="plot-label" x="709" y="715" font-size="16" fill="#0055aa">46</text>
+<rect id="plot_47" class="plot-area" x="611" y="691" width="92" height="185" />
+<text class="plot-label" x="615" y="715" font-size="16" fill="#0055aa">47</text>
+<rect id="plot_48" class="plot-area" x="499" y="691" width="111" height="184" />
+<text class="plot-label" x="503" y="715" font-size="16" fill="#0055aa">48</text>
+<rect id="plot_9" class="plot-area" x="247" y="440" width="144" height="93" />
+<text class="plot-label" x="251" y="464" font-size="16" fill="#0055aa">9</text>
+</svg>

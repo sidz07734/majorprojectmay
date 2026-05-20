@@ -1,0 +1,50 @@
+[
+  {
+    "blob_id": "b7",
+    "original_text": "ವಾರ್ಡ್ ನಂ . .",
+    "canonical_field": "ward_number",
+    "confidence": 0.95
+  },
+  {
+    "blob_id": "b10",
+    "original_text": "ನಿವೇಶನ ಸಂಖ್ಯೆ",
+    "canonical_field": "plot_number",
+    "confidence": 0.95
+  },
+  {
+    "blob_id": "b12",
+    "original_text": "ಸ್ವತ್ತಿನ ವಿಸ್ತೀರ್ಣ",
+    "canonical_field": "area",
+    "confidence": 0.95
+  },
+  {
+    "blob_id": "b13",
+    "original_text": "ಮಾಲೀಕರ ಹೆಸರು",
+    "canonical_field": "owner_name",
+    "confidence": 0.95
+  },
+  {
+    "blob_id": "b14",
+    "original_text": "ವಿಳಾಸ",
+    "canonical_field": "address",
+    "confidence": 0.95
+  },
+  {
+    "blob_id": "b40",
+    "original_text": "ಆಸ್ತಿಯ ಉಪಯೋಗ",
+    "canonical_field": "property_use",
+    "confidence": 0.95
+  },
+  {
+    "blob_id": "b5",
+    "original_text": "ಗ್ರಾಮ :",
+    "canonical_field": "village",
+    "confidence": 0.9
+  },
+  {
+    "blob_id": "b85",
+    "original_text": "ಅರ್ಜಿ ಸಲ್ಲಿಸಿದ ದಿನಾಂಕ :",
+    "canonical_field": "registration_date",
+    "confidence": 0.85
+  }
+]

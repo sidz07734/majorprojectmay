@@ -1,0 +1,300 @@
+{
+  "ward_number": [
+    {
+      "blob_id": "b21",
+      "text": "7",
+      "distance": 139.0,
+      "relation": "below"
+    },
+    {
+      "blob_id": "b8",
+      "text": "ಪುಟ ಸಂಖ್ಯೆ , 90",
+      "distance": 400.0,
+      "relation": "right_of"
+    },
+    {
+      "blob_id": "b47",
+      "text": "ಪ್ರಕರಣದ 111 ರಂತೆ ಹಕ್ಕು ವರ್ಗಾವಣೆ ನೋಟೀಸು",
+      "distance": 441.0,
+      "relation": "cell_below(merged)"
+    }
+  ],
+  "plot_number": [
+    {
+      "blob_id": "b16",
+      "text": "2",
+      "distance": 62.0,
+      "relation": "below"
+    },
+    {
+      "blob_id": "b29",
+      "text": "1560/1625 1367",
+      "distance": 104.0,
+      "relation": "cell_below(merged)"
+    },
+    {
+      "blob_id": "b29",
+      "text": "1560/1625",
+      "distance": 104.0,
+      "relation": "below"
+    },
+    {
+      "blob_id": "b11",
+      "text": "ಕಟ್ಟಡದ ನಂಬರು",
+      "distance": 129.0,
+      "relation": "right_of"
+    },
+    {
+      "blob_id": "b33",
+      "text": "1367",
+      "distance": 185.0,
+      "relation": "below"
+    }
+  ],
+  "area": [
+    {
+      "blob_id": "b18",
+      "text": "4",
+      "distance": 56.0,
+      "relation": "below"
+    },
+    {
+      "blob_id": "b30",
+      "text": "60x40",
+      "distance": 128.0,
+      "relation": "cell_below(merged)"
+    },
+    {
+      "blob_id": "b30",
+      "text": "60x40",
+      "distance": 128.0,
+      "relation": "below"
+    }
+  ],
+  "owner_name": [
+    {
+      "blob_id": "b19",
+      "text": ")",
+      "distance": 58.0,
+      "relation": "below"
+    },
+    {
+      "blob_id": "b28",
+      "text": "MORECTAS PN So. ತರಿಗೆ ಸಂದಾಯವಾದ ದಿನಾಂಕ",
+      "distance": 74.0,
+      "relation": "cell_below(merged)"
+    },
+    {
+      "blob_id": "b28",
+      "text": "MORECTAS",
+      "distance": 74.0,
+      "relation": "below"
+    },
+    {
+      "blob_id": "b6",
+      "text": "_",
+      "distance": 104.0,
+      "relation": "above"
+    },
+    {
+      "blob_id": "b32",
+      "text": ". 8",
+      "distance": 148.0,
+      "relation": "below"
+    },
+    {
+      "blob_id": "b2",
+      "text": "ಆಸ್ತಿತೆರಿಗೆ ಆಸ್ತಿ ತೆರಿಗೆ ವಿವರ , ಸ್ವಯಂ ಘೋಷಿತ ಆಸ್ತಿತೆರಿಗೆ ಪದ್ಧತಿ , ಫಾರಂ ನಂ ನಂ . . III ( ರೂಲ್ .20 )",
+      "distance": 160.0,
+      "relation": "above"
+    },
+    {
+      "blob_id": "b34",
+      "text": "PN",
+      "distance": 177.0,
+      "relation": "below"
+    },
+    {
+      "blob_id": "b0",
+      "text": "ಬ್ಯಾಟ ಟರಾಯನಪುರ ನಗರಸಭೆ , ಬೆಂಗಳೂರು - 92",
+      "distance": 208.0,
+      "relation": "above"
+    },
+    {
+      "blob_id": "b35",
+      "text": "So.",
+      "distance": 228.0,
+      "relation": "below"
+    },
+    {
+      "blob_id": "b45",
+      "text": "ತರಿಗೆ ಸಂದಾಯವಾದ ದಿನಾಂಕ",
+      "distance": 350.0,
+      "relation": "below"
+    }
+  ],
+  "address": [
+    {
+      "blob_id": "b20",
+      "text": "6",
+      "distance": 67.0,
+      "relation": "below"
+    },
+    {
+      "blob_id": "b2",
+      "text": "ಆಸ್ತಿತೆರಿಗೆ ಆಸ್ತಿ ತೆರಿಗೆ ವಿವರ , ಸ್ವಯಂ ಘೋಷಿತ ಆಸ್ತಿತೆರಿಗೆ ಪದ್ಧತಿ , ಫಾರಂ ನಂ ನಂ . . III ( ರೂಲ್ .20 )",
+      "distance": 164.0,
+      "relation": "above"
+    },
+    {
+      "blob_id": "b0",
+      "text": "ಬ್ಯಾಟ ಟರಾಯನಪುರ ನಗರಸಭೆ , ಬೆಂಗಳೂರು - 92",
+      "distance": 212.0,
+      "relation": "above"
+    }
+  ],
+  "property_use": [
+    {
+      "blob_id": "b58",
+      "text": "15",
+      "distance": 33.0,
+      "relation": "cell_below(merged)"
+    },
+    {
+      "blob_id": "b58",
+      "text": "15",
+      "distance": 33.0,
+      "relation": "below"
+    },
+    {
+      "blob_id": "b72",
+      "text": "805",
+      "distance": 101.0,
+      "relation": "below"
+    },
+    {
+      "blob_id": "b41",
+      "text": "ಅನುಭೋಗ ಬಾಡಿಗೆ",
+      "distance": 131.0,
+      "relation": "right_of"
+    },
+    {
+      "blob_id": "b49",
+      "text": "/ |",
+      "distance": 136.0,
+      "relation": "right_of"
+    },
+    {
+      "blob_id": "b42",
+      "text": "ಸಂದಾಯವಾದ ಆಸ್ತಿತೆರಿಗೆ",
+      "distance": 324.0,
+      "relation": "right_of"
+    }
+  ],
+  "village": [
+    {
+      "blob_id": "b9",
+      "text": "ಸಂಖ್ಯೆ .",
+      "distance": 60.0,
+      "relation": "cell_below(merged)"
+    },
+    {
+      "blob_id": "b9",
+      "text": "ಸಂಖ್ಯೆ .",
+      "distance": 60.0,
+      "relation": "below"
+    },
+    {
+      "blob_id": "b15",
+      "text": "1",
+      "distance": 137.0,
+      "relation": "below"
+    },
+    {
+      "blob_id": "b39",
+      "text": "ಕಟ್ಟಡದ ಕಾಲಾವಧಿ",
+      "distance": 544.0,
+      "relation": "col_scan"
+    },
+    {
+      "blob_id": "b57",
+      "text": "14",
+      "distance": 665.0,
+      "relation": "col_scan"
+    },
+    {
+      "blob_id": "b6",
+      "text": "_",
+      "distance": 940.0,
+      "relation": "row_scan"
+    },
+    {
+      "blob_id": "b83",
+      "text": "ಅರ್ಜಿ ಸಲ್ಲಿಸಿದವರು :",
+      "distance": 1014.0,
+      "relation": "col_scan"
+    },
+    {
+      "blob_id": "b86",
+      "text": "ಸಿದ್ಧಪಡಿಸಿದವರು :",
+      "distance": 1110.0,
+      "relation": "col_scan"
+    },
+    {
+      "blob_id": "b87",
+      "text": "ಪರಿಶೀಲಿಸಿದವರು :",
+      "distance": 1157.0,
+      "relation": "col_scan"
+    },
+    {
+      "blob_id": "b89",
+      "text": "ಹಂಚಿದ ದಿನಾಂಕ :",
+      "distance": 1205.0,
+      "relation": "col_scan"
+    }
+  ],
+  "registration_date": [
+    {
+      "blob_id": "b86",
+      "text": "ಸಿದ್ಧಪಡಿಸಿದವರು : ಪರಿಶೀಲಿಸಿದವರು : ಹಂಚಿದ ದಿನಾಂಕ :",
+      "distance": 16.0,
+      "relation": "cell_below(merged)"
+    },
+    {
+      "blob_id": "b86",
+      "text": "ಸಿದ್ಧಪಡಿಸಿದವರು :",
+      "distance": 16.0,
+      "relation": "below"
+    },
+    {
+      "blob_id": "b87",
+      "text": "ಪರಿಶೀಲಿಸಿದವರು :",
+      "distance": 63.0,
+      "relation": "below"
+    },
+    {
+      "blob_id": "b83",
+      "text": "ಅರ್ಜಿ ಸಲ್ಲಿಸಿದವರು :",
+      "distance": 68.0,
+      "relation": "above"
+    },
+    {
+      "blob_id": "b89",
+      "text": "ಹಂಚಿದ ದಿನಾಂಕ :",
+      "distance": 111.0,
+      "relation": "below"
+    },
+    {
+      "blob_id": "b72",
+      "text": "805",
+      "distance": 255.0,
+      "relation": "above"
+    },
+    {
+      "blob_id": "b57",
+      "text": "14",
+      "distance": 438.0,
+      "relation": "above"
+    }
+  ]
+}
